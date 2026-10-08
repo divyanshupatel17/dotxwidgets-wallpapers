@@ -1,1455 +1,2168 @@
 {
   "schema": 1,
-  "version": 3,
-  "updatedAt": "2026-09-24",
-  "cdnBase": "https://cdn.jsdelivr.net/gh/divyanshupatel17/dotxwidgets-wallpapers@v3/wallpapers/",
+  "version": 4,
+  "updatedAt": "2026-10-08",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/divyanshupatel17/dotxwidgets-wallpapers@v4/wallpapers/",
   "categories": [
     {
-      "id": "solid",
-      "label": "Solid",
+      "id": "motivation",
+      "label": "Motivation",
       "order": 1,
       "keywords": [
-        "flat",
-        "plain",
-        "single colour",
-        "single color",
-        "amoled",
-        "oled",
-        "pure black",
-        "minimal"
+        "quote",
+        "quotes",
+        "text",
+        "words",
+        "inspiration",
+        "typography",
+        "mindset"
       ]
     },
     {
-      "id": "gradient",
-      "label": "Gradient",
+      "id": "amoled",
+      "label": "AMOLED",
       "order": 2,
       "keywords": [
-        "fade",
-        "two tone",
-        "blend",
-        "ramp",
-        "colour",
-        "color"
+        "black",
+        "oled",
+        "dark",
+        "battery",
+        "minimal",
+        "pure black"
       ]
     },
     {
-      "id": "blur",
-      "label": "Blur Grainy",
+      "id": "fluid",
+      "label": "Liquid",
       "order": 3,
       "keywords": [
-        "grain",
-        "grainy",
-        "bokeh",
-        "soft",
-        "defocus",
-        "noise",
-        "frosted"
+        "fluid",
+        "silk",
+        "liquid",
+        "flow",
+        "satin",
+        "abstract"
+      ]
+    },
+    {
+      "id": "3d",
+      "label": "3D",
+      "order": 4,
+      "keywords": [
+        "3d",
+        "sphere",
+        "orb",
+        "render",
+        "object",
+        "chrome"
       ]
     },
     {
       "id": "dot_matrix",
       "label": "Dot Matrix",
-      "order": 4,
+      "order": 5,
       "keywords": [
         "dots",
         "grid",
         "matrix",
         "halftone",
+        "led",
         "pattern"
       ]
     },
     {
       "id": "mesh",
       "label": "Mesh",
-      "order": 5,
+      "order": 6,
       "keywords": [
         "mesh",
-        "warp",
-        "flow",
-        "liquid",
-        "wave"
+        "blend",
+        "soft",
+        "colourful",
+        "colorful",
+        "pastel"
       ]
     },
     {
-      "id": "duotone",
-      "label": "Duotone",
-      "order": 6,
+      "id": "aurora",
+      "label": "Aurora",
+      "order": 7,
       "keywords": [
-        "duotone",
-        "two tone",
-        "split",
-        "contrast"
+        "aurora",
+        "northern lights",
+        "sky",
+        "night",
+        "glow"
+      ]
+    },
+    {
+      "id": "space",
+      "label": "Space",
+      "order": 8,
+      "keywords": [
+        "space",
+        "planet",
+        "stars",
+        "galaxy",
+        "cosmos"
+      ]
+    },
+    {
+      "id": "lines",
+      "label": "Lines",
+      "order": 9,
+      "keywords": [
+        "lines",
+        "topographic",
+        "contour",
+        "map",
+        "pattern"
+      ]
+    },
+    {
+      "id": "geometric",
+      "label": "Geometric",
+      "order": 10,
+      "keywords": [
+        "geometric",
+        "shapes",
+        "bauhaus",
+        "circles",
+        "art"
+      ]
+    },
+    {
+      "id": "gradient",
+      "label": "Gradient",
+      "order": 11,
+      "keywords": [
+        "gradient",
+        "fade",
+        "blend",
+        "colour",
+        "color",
+        "smooth"
       ]
     }
   ],
   "wallpapers": [
     {
-      "id": "solid_true_black",
-      "title": "True Black",
+      "id": "mot_discipline_black",
+      "title": "Discipline",
       "categories": [
-        "solid"
+        "motivation"
       ],
       "keywords": [
-        "amoled",
-        "oled",
-        "pure black",
-        "battery"
+        "discipline",
+        "focus",
+        "black"
       ],
-      "thumb": "thumb/solid_true_black.webp",
-      "preview": "preview/solid_true_black.webp",
-      "full": "full/solid_true_black.webp",
+      "thumb": "thumb/mot_discipline_black.webp",
+      "preview": "preview/mot_discipline_black.webp",
+      "full": "full/mot_discipline_black.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 8256,
-      "dominant": "#000000",
-      "accent": "#000000",
+      "bytes": 549970,
+      "dominant": "#433A3A",
+      "accent": "#FF271D",
       "topPick": true,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_charcoal",
-      "title": "Charcoal",
+      "id": "mot_do_it_anyway_red",
+      "title": "Do It Anyway",
       "categories": [
-        "solid"
+        "motivation"
       ],
       "keywords": [
-        "dark",
-        "grey",
-        "gray",
-        "near black"
+        "action",
+        "courage",
+        "red"
       ],
-      "thumb": "thumb/solid_charcoal.webp",
-      "preview": "preview/solid_charcoal.webp",
-      "full": "full/solid_charcoal.webp",
+      "thumb": "thumb/mot_do_it_anyway_red.webp",
+      "preview": "preview/mot_do_it_anyway_red.webp",
+      "full": "full/mot_do_it_anyway_red.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 13966,
-      "dominant": "#121212",
-      "accent": "#121212",
-      "topPick": false,
-      "addedAt": "2026-09-23"
+      "bytes": 550072,
+      "dominant": "#CA3731",
+      "accent": "#E32617",
+      "topPick": true,
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_graphite",
-      "title": "Graphite",
+      "id": "mot_quiet_work_white",
+      "title": "Quiet Work",
       "categories": [
-        "solid"
+        "motivation"
       ],
       "keywords": [
-        "dark",
-        "grey",
-        "gray",
-        "slate"
+        "work",
+        "hustle",
+        "white"
       ],
-      "thumb": "thumb/solid_graphite.webp",
-      "preview": "preview/solid_graphite.webp",
-      "full": "full/solid_graphite.webp",
+      "thumb": "thumb/mot_quiet_work_white.webp",
+      "preview": "preview/mot_quiet_work_white.webp",
+      "full": "full/mot_quiet_work_white.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 17096,
-      "dominant": "#1C1C1E",
-      "accent": "#1C1C1E",
+      "bytes": 556462,
+      "dominant": "#E8E3DE",
+      "accent": "#D91E16",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_ink_navy",
-      "title": "Ink Navy",
+      "id": "mot_less_scroll_black",
+      "title": "Less Scroll",
       "categories": [
-        "solid"
+        "motivation"
       ],
       "keywords": [
-        "dark",
+        "phone",
+        "mindful",
+        "detox",
+        "black"
+      ],
+      "thumb": "thumb/mot_less_scroll_black.webp",
+      "preview": "preview/mot_less_scroll_black.webp",
+      "full": "full/mot_less_scroll_black.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 547244,
+      "dominant": "#322726",
+      "accent": "#E51D14",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_one_more_red",
+      "title": "One More",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "gym",
+        "fitness",
+        "grind",
+        "red"
+      ],
+      "thumb": "thumb/mot_one_more_red.webp",
+      "preview": "preview/mot_one_more_red.webp",
+      "full": "full/mot_one_more_red.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 516662,
+      "dominant": "#CE5754",
+      "accent": "#DD1000",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_small_steps_white",
+      "title": "Small Steps",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "progress",
+        "habit",
+        "white"
+      ],
+      "thumb": "thumb/mot_small_steps_white.webp",
+      "preview": "preview/mot_small_steps_white.webp",
+      "full": "full/mot_small_steps_white.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 557956,
+      "dominant": "#EBE6E1",
+      "accent": "#D61E16",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_focus_black",
+      "title": "Focus",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "focus",
+        "study",
+        "minimal",
+        "black"
+      ],
+      "thumb": "thumb/mot_focus_black.webp",
+      "preview": "preview/mot_focus_black.webp",
+      "full": "full/mot_focus_black.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 549326,
+      "dominant": "#340C0C",
+      "accent": "#FF281D",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_build_it_red",
+      "title": "Build It",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "build",
+        "create",
+        "founder",
+        "red"
+      ],
+      "thumb": "thumb/mot_build_it_red.webp",
+      "preview": "preview/mot_build_it_red.webp",
+      "full": "full/mot_build_it_red.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 528832,
+      "dominant": "#CE4E49",
+      "accent": "#DF1101",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_no_zero_days_white",
+      "title": "No Zero Days",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "consistency",
+        "habit",
+        "white"
+      ],
+      "thumb": "thumb/mot_no_zero_days_white.webp",
+      "preview": "preview/mot_no_zero_days_white.webp",
+      "full": "full/mot_no_zero_days_white.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 553886,
+      "dominant": "#E4DDD9",
+      "accent": "#D30400",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_stay_hungry_black",
+      "title": "Stay Hungry",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "ambition",
+        "drive",
+        "black"
+      ],
+      "thumb": "thumb/mot_stay_hungry_black.webp",
+      "preview": "preview/mot_stay_hungry_black.webp",
+      "full": "full/mot_stay_hungry_black.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 553894,
+      "dominant": "#564948",
+      "accent": "#FF271D",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_start_now_red",
+      "title": "Start Now",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "start",
+        "procrastination",
+        "red"
+      ],
+      "thumb": "thumb/mot_start_now_red.webp",
+      "preview": "preview/mot_start_now_red.webp",
+      "full": "full/mot_start_now_red.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 539336,
+      "dominant": "#CB4743",
+      "accent": "#F6382A",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_progress_white",
+      "title": "Progress",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "progress",
+        "perfection",
+        "white"
+      ],
+      "thumb": "thumb/mot_progress_white.webp",
+      "preview": "preview/mot_progress_white.webp",
+      "full": "full/mot_progress_white.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 558568,
+      "dominant": "#E7E2DD",
+      "accent": "#D61D15",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_make_it_happen_serif",
+      "title": "Make It Happen",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "elegant",
+        "serif",
+        "black"
+      ],
+      "thumb": "thumb/mot_make_it_happen_serif.webp",
+      "preview": "preview/mot_make_it_happen_serif.webp",
+      "full": "full/mot_make_it_happen_serif.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 578164,
+      "dominant": "#241A1A",
+      "accent": "#B21E17",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_trust_process_serif",
+      "title": "Trust the Process",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "patience",
+        "serif",
+        "white"
+      ],
+      "thumb": "thumb/mot_trust_process_serif.webp",
+      "preview": "preview/mot_trust_process_serif.webp",
+      "full": "full/mot_trust_process_serif.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 579146,
+      "dominant": "#ECE8E3",
+      "accent": "#E06962",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_be_kind_serif",
+      "title": "Be Kind",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "kind",
+        "calm",
+        "serif",
+        "red"
+      ],
+      "thumb": "thumb/mot_be_kind_serif.webp",
+      "preview": "preview/mot_be_kind_serif.webp",
+      "full": "full/mot_be_kind_serif.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 583812,
+      "dominant": "#CD2E26",
+      "accent": "#DE2517",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_dot_keep_going",
+      "title": "Keep Going",
+      "categories": [
+        "motivation",
+        "dot_matrix"
+      ],
+      "keywords": [
+        "dots",
+        "led",
+        "black"
+      ],
+      "thumb": "thumb/mot_dot_keep_going.webp",
+      "preview": "preview/mot_dot_keep_going.webp",
+      "full": "full/mot_dot_keep_going.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 470714,
+      "dominant": "#201717",
+      "accent": "#AA1E18",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_dot_dream_big",
+      "title": "Dream Big",
+      "categories": [
+        "motivation",
+        "dot_matrix"
+      ],
+      "keywords": [
+        "dots",
+        "led",
+        "white"
+      ],
+      "thumb": "thumb/mot_dot_dream_big.webp",
+      "preview": "preview/mot_dot_dream_big.webp",
+      "full": "full/mot_dot_dream_big.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 370416,
+      "dominant": "#ECE9E4",
+      "accent": "#E06962",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_dot_no_limits",
+      "title": "No Limits",
+      "categories": [
+        "motivation",
+        "dot_matrix"
+      ],
+      "keywords": [
+        "dots",
+        "led",
+        "red"
+      ],
+      "thumb": "thumb/mot_dot_no_limits.webp",
+      "preview": "preview/mot_dot_no_limits.webp",
+      "full": "full/mot_dot_no_limits.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 469250,
+      "dominant": "#D22A23",
+      "accent": "#E02219",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_eclipse",
+      "title": "Eclipse",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "eclipse",
+        "ring",
+        "red",
+        "black"
+      ],
+      "thumb": "thumb/amoled_eclipse.webp",
+      "preview": "preview/amoled_eclipse.webp",
+      "full": "full/amoled_eclipse.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 34408,
+      "dominant": "#220101",
+      "accent": "#B71C14",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_eclipse_ice",
+      "title": "Ice Eclipse",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "eclipse",
         "blue",
-        "midnight"
+        "black"
       ],
-      "thumb": "thumb/solid_ink_navy.webp",
-      "preview": "preview/solid_ink_navy.webp",
-      "full": "full/solid_ink_navy.webp",
+      "thumb": "thumb/amoled_eclipse_ice.webp",
+      "preview": "preview/amoled_eclipse_ice.webp",
+      "full": "full/amoled_eclipse_ice.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 26770,
-      "dominant": "#0A1628",
-      "accent": "#0A1628",
+      "bytes": 35984,
+      "dominant": "#0E1A27",
+      "accent": "#6494C6",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_signal_red",
-      "title": "Signal Red",
+      "id": "amoled_horizon",
+      "title": "Horizon",
       "categories": [
-        "solid"
+        "amoled"
+      ],
+      "keywords": [
+        "horizon",
+        "line",
+        "red"
+      ],
+      "thumb": "thumb/amoled_horizon.webp",
+      "preview": "preview/amoled_horizon.webp",
+      "full": "full/amoled_horizon.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 20156,
+      "dominant": "#1B0101",
+      "accent": "#8B120C",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_horizon_gold",
+      "title": "Gold Horizon",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "horizon",
+        "gold",
+        "warm"
+      ],
+      "thumb": "thumb/amoled_horizon_gold.webp",
+      "preview": "preview/amoled_horizon_gold.webp",
+      "full": "full/amoled_horizon_gold.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 21522,
+      "dominant": "#1E1303",
+      "accent": "#966F26",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_ember_orb",
+      "title": "Ember",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "orb",
+        "glow",
+        "red"
+      ],
+      "thumb": "thumb/amoled_ember_orb.webp",
+      "preview": "preview/amoled_ember_orb.webp",
+      "full": "full/amoled_ember_orb.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 26708,
+      "dominant": "#380302",
+      "accent": "#FF2C21",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_violet_orb",
+      "title": "Violet Orb",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "orb",
+        "purple",
+        "glow"
+      ],
+      "thumb": "thumb/amoled_violet_orb.webp",
+      "preview": "preview/amoled_violet_orb.webp",
+      "full": "full/amoled_violet_orb.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 25950,
+      "dominant": "#1F113D",
+      "accent": "#9261FD",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_red_line",
+      "title": "Red Line",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "line",
+        "minimal",
+        "red"
+      ],
+      "thumb": "thumb/amoled_red_line.webp",
+      "preview": "preview/amoled_red_line.webp",
+      "full": "full/amoled_red_line.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 16884,
+      "dominant": "#0E0000",
+      "accent": "#480604",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_dot_rise",
+      "title": "Dot Rise",
+      "categories": [
+        "amoled",
+        "dot_matrix"
+      ],
+      "keywords": [
+        "dots",
+        "grid",
+        "white"
+      ],
+      "thumb": "thumb/amoled_dot_rise.webp",
+      "preview": "preview/amoled_dot_rise.webp",
+      "full": "full/amoled_dot_rise.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 157902,
+      "dominant": "#070707",
+      "accent": "#292928",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_arcs",
+      "title": "Arcs",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "arcs",
+        "circles",
+        "minimal"
+      ],
+      "thumb": "thumb/amoled_arcs.webp",
+      "preview": "preview/amoled_arcs.webp",
+      "full": "full/amoled_arcs.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 32690,
+      "dominant": "#020101",
+      "accent": "#020101",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_stardust",
+      "title": "Stardust",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "stars",
+        "space",
+        "night"
+      ],
+      "thumb": "thumb/amoled_stardust.webp",
+      "preview": "preview/amoled_stardust.webp",
+      "full": "full/amoled_stardust.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 55778,
+      "dominant": "#100934",
+      "accent": "#332181",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_crimson_silk",
+      "title": "Crimson Silk",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "silk",
+        "red",
+        "liquid",
+        "dark"
+      ],
+      "thumb": "thumb/fluid_crimson_silk.webp",
+      "preview": "preview/fluid_crimson_silk.webp",
+      "full": "full/fluid_crimson_silk.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 386888,
+      "dominant": "#AD4C48",
+      "accent": "#DB2017",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_obsidian",
+      "title": "Obsidian",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "chrome",
+        "black",
+        "metal",
+        "liquid"
+      ],
+      "thumb": "thumb/fluid_obsidian.webp",
+      "preview": "preview/fluid_obsidian.webp",
+      "full": "full/fluid_obsidian.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 385370,
+      "dominant": "#515155",
+      "accent": "#85858F",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_liquid_gold",
+      "title": "Liquid Gold",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "gold",
+        "luxury",
+        "warm"
+      ],
+      "thumb": "thumb/fluid_liquid_gold.webp",
+      "preview": "preview/fluid_liquid_gold.webp",
+      "full": "full/fluid_liquid_gold.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 392776,
+      "dominant": "#7F6237",
+      "accent": "#C48A1B",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_abyss",
+      "title": "Abyss",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "ocean",
+        "blue",
+        "deep"
+      ],
+      "thumb": "thumb/fluid_abyss.webp",
+      "preview": "preview/fluid_abyss.webp",
+      "full": "full/fluid_abyss.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 385368,
+      "dominant": "#324861",
+      "accent": "#0E6CA3",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_amethyst",
+      "title": "Amethyst",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "purple",
+        "violet",
+        "silk"
+      ],
+      "thumb": "thumb/fluid_amethyst.webp",
+      "preview": "preview/fluid_amethyst.webp",
+      "full": "full/fluid_amethyst.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 398258,
+      "dominant": "#6F5C9D",
+      "accent": "#8443F9",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_pearl",
+      "title": "Pearl",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "white",
+        "light",
+        "pearl",
+        "soft"
+      ],
+      "thumb": "thumb/fluid_pearl.webp",
+      "preview": "preview/fluid_pearl.webp",
+      "full": "full/fluid_pearl.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 322746,
+      "dominant": "#EDEAE6",
+      "accent": "#C0BAB2",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_rose_satin",
+      "title": "Rose Satin",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "pink",
+        "rose",
+        "satin"
+      ],
+      "thumb": "thumb/fluid_rose_satin.webp",
+      "preview": "preview/fluid_rose_satin.webp",
+      "full": "full/fluid_rose_satin.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 378312,
+      "dominant": "#BD8895",
+      "accent": "#A03353",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_emerald",
+      "title": "Emerald",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "green",
+        "emerald",
+        "deep"
+      ],
+      "thumb": "thumb/fluid_emerald.webp",
+      "preview": "preview/fluid_emerald.webp",
+      "full": "full/fluid_emerald.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 404756,
+      "dominant": "#4C9878",
+      "accent": "#10B77F",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_holo",
+      "title": "Holo",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "iridescent",
+        "holographic",
+        "pastel"
+      ],
+      "thumb": "thumb/fluid_holo.webp",
+      "preview": "preview/fluid_holo.webp",
+      "full": "full/fluid_holo.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 307238,
+      "dominant": "#ABB9CF",
+      "accent": "#7CD0F9",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_lava",
+      "title": "Lava",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "lava",
+        "fire",
+        "orange"
+      ],
+      "thumb": "thumb/fluid_lava.webp",
+      "preview": "preview/fluid_lava.webp",
+      "full": "full/fluid_lava.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 392944,
+      "dominant": "#8A4023",
+      "accent": "#F86015",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_sunset_bloom",
+      "title": "Sunset Bloom",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "sunset",
+        "warm",
+        "orange",
+        "pink"
+      ],
+      "thumb": "thumb/mesh_sunset_bloom.webp",
+      "preview": "preview/mesh_sunset_bloom.webp",
+      "full": "full/mesh_sunset_bloom.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 1043460,
+      "dominant": "#B63991",
+      "accent": "#EB2E7D",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_nordic",
+      "title": "Nordic",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "cool",
+        "blue",
+        "calm"
+      ],
+      "thumb": "thumb/mesh_nordic.webp",
+      "preview": "preview/mesh_nordic.webp",
+      "full": "full/mesh_nordic.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 1043944,
+      "dominant": "#7C9FC0",
+      "accent": "#76C5EF",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_peach_fizz",
+      "title": "Peach Fizz",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "peach",
+        "pastel",
+        "light"
+      ],
+      "thumb": "thumb/mesh_peach_fizz.webp",
+      "preview": "preview/mesh_peach_fizz.webp",
+      "full": "full/mesh_peach_fizz.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 931728,
+      "dominant": "#F1DEAD",
+      "accent": "#F8CAA1",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_midnight_city",
+      "title": "Midnight City",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "night",
+        "neon",
+        "dark"
+      ],
+      "thumb": "thumb/mesh_midnight_city.webp",
+      "preview": "preview/mesh_midnight_city.webp",
+      "full": "full/mesh_midnight_city.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 1045822,
+      "dominant": "#491A50",
+      "accent": "#971E55",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_matcha",
+      "title": "Matcha",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "green",
+        "fresh",
+        "soft"
+      ],
+      "thumb": "thumb/mesh_matcha.webp",
+      "preview": "preview/mesh_matcha.webp",
+      "full": "full/mesh_matcha.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 1038360,
+      "dominant": "#9FD5AF",
+      "accent": "#48CF78",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_red_alert",
+      "title": "Red Alert",
+      "categories": [
+        "mesh"
       ],
       "keywords": [
         "red",
         "bold",
-        "bright"
+        "black"
       ],
-      "thumb": "thumb/solid_signal_red.webp",
-      "preview": "preview/solid_signal_red.webp",
-      "full": "full/solid_signal_red.webp",
+      "thumb": "thumb/mesh_red_alert.webp",
+      "preview": "preview/mesh_red_alert.webp",
+      "full": "full/mesh_red_alert.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 23072,
-      "dominant": "#E0392C",
-      "accent": "#E0392C",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_bone",
-      "title": "Bone",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "white",
-        "light",
-        "cream",
-        "off white"
-      ],
-      "thumb": "thumb/solid_bone.webp",
-      "preview": "preview/solid_bone.webp",
-      "full": "full/solid_bone.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 21384,
-      "dominant": "#F2EFE9",
-      "accent": "#F2EFE9",
+      "bytes": 976678,
+      "dominant": "#971E17",
+      "accent": "#F5382C",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_sand",
-      "title": "Sand",
+      "id": "mesh_lilac_dream",
+      "title": "Lilac Dream",
       "categories": [
-        "solid"
+        "mesh"
       ],
       "keywords": [
-        "beige",
-        "tan",
-        "light",
-        "warm"
-      ],
-      "thumb": "thumb/solid_sand.webp",
-      "preview": "preview/solid_sand.webp",
-      "full": "full/solid_sand.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 12594,
-      "dominant": "#D8C9A8",
-      "accent": "#D8C9A8",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_forest",
-      "title": "Forest",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "green",
-        "dark",
-        "deep"
-      ],
-      "thumb": "thumb/solid_forest.webp",
-      "preview": "preview/solid_forest.webp",
-      "full": "full/solid_forest.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 16034,
-      "dominant": "#12352B",
-      "accent": "#12352B",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_black_teal",
-      "title": "Black Teal",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "teal",
-        "green",
-        "fade"
-      ],
-      "thumb": "thumb/gradient_black_teal.webp",
-      "preview": "preview/gradient_black_teal.webp",
-      "full": "full/gradient_black_teal.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 94622,
-      "dominant": "#02302B",
-      "accent": "#0D897C",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_black_crimson",
-      "title": "Black Crimson",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "red",
-        "fade"
-      ],
-      "thumb": "thumb/gradient_black_crimson.webp",
-      "preview": "preview/gradient_black_crimson.webp",
-      "full": "full/gradient_black_crimson.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 91404,
-      "dominant": "#500E09",
-      "accent": "#DB372B",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_black_violet",
-      "title": "Black Violet",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
+        "lilac",
         "purple",
-        "violet",
-        "fade"
+        "pastel"
       ],
-      "thumb": "thumb/gradient_black_violet.webp",
-      "preview": "preview/gradient_black_violet.webp",
-      "full": "full/gradient_black_violet.webp",
+      "thumb": "thumb/mesh_lilac_dream.webp",
+      "preview": "preview/mesh_lilac_dream.webp",
+      "full": "full/mesh_lilac_dream.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 88210,
-      "dominant": "#24094F",
-      "accent": "#6B27D5",
+      "bytes": 1034422,
+      "dominant": "#CDBCF4",
+      "accent": "#A7B1F4",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_black_amber",
-      "title": "Black Amber",
+      "id": "mesh_desert",
+      "title": "Desert",
       "categories": [
-        "gradient"
+        "mesh"
       ],
       "keywords": [
-        "dark",
-        "orange",
-        "amber",
-        "gold"
-      ],
-      "thumb": "thumb/gradient_black_amber.webp",
-      "preview": "preview/gradient_black_amber.webp",
-      "full": "full/gradient_black_amber.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 99570,
-      "dominant": "#573502",
-      "accent": "#F09A0A",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_black_azure",
-      "title": "Black Azure",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "blue",
-        "fade"
-      ],
-      "thumb": "thumb/gradient_black_azure.webp",
-      "preview": "preview/gradient_black_azure.webp",
-      "full": "full/gradient_black_azure.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 97266,
-      "dominant": "#05275B",
-      "accent": "#1C72F0",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_white_citron",
-      "title": "White Citron",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "white",
-        "yellow",
-        "bright"
-      ],
-      "thumb": "thumb/gradient_white_citron.webp",
-      "preview": "preview/gradient_white_citron.webp",
-      "full": "full/gradient_white_citron.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 121984,
-      "dominant": "#F8F8D3",
-      "accent": "#E9E525",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_white_rose",
-      "title": "White Rose",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "pink",
-        "rose",
-        "soft"
-      ],
-      "thumb": "thumb/gradient_white_rose.webp",
-      "preview": "preview/gradient_white_rose.webp",
-      "full": "full/gradient_white_rose.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 111716,
-      "dominant": "#FDDAEA",
-      "accent": "#F474B7",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_cream_sand",
-      "title": "Cream Sand",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
+        "sand",
         "beige",
-        "tan",
-        "warm",
-        "neutral"
-      ],
-      "thumb": "thumb/gradient_cream_sand.webp",
-      "preview": "preview/gradient_cream_sand.webp",
-      "full": "full/gradient_cream_sand.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 163488,
-      "dominant": "#E7DABE",
-      "accent": "#CAAA6B",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_slate_mist",
-      "title": "Slate Mist",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "grey",
-        "gray",
-        "cool",
-        "neutral"
-      ],
-      "thumb": "thumb/gradient_slate_mist.webp",
-      "preview": "preview/gradient_slate_mist.webp",
-      "full": "full/gradient_slate_mist.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 162252,
-      "dominant": "#C4CBD4",
-      "accent": "#7F8EA1",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_ink_ocean",
-      "title": "Ink Ocean",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "blue",
-        "cyan",
-        "deep"
-      ],
-      "thumb": "thumb/gradient_ink_ocean.webp",
-      "preview": "preview/gradient_ink_ocean.webp",
-      "full": "full/gradient_ink_ocean.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 163844,
-      "dominant": "#094A5E",
-      "accent": "#0EA3C4",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_ember",
-      "title": "Ember",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "orange",
-        "fire",
-        "warm"
-      ],
-      "thumb": "thumb/gradient_ember.webp",
-      "preview": "preview/gradient_ember.webp",
-      "full": "full/gradient_ember.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 153630,
-      "dominant": "#702611",
-      "accent": "#FB5A28",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_moss",
-      "title": "Moss",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "green",
-        "nature"
-      ],
-      "thumb": "thumb/gradient_moss.webp",
-      "preview": "preview/gradient_moss.webp",
-      "full": "full/gradient_moss.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 161466,
-      "dominant": "#284C31",
-      "accent": "#5DA769",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_ember_drift",
-      "title": "Ember Drift",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "red",
-        "grain",
-        "soft",
-        "bokeh"
-      ],
-      "thumb": "thumb/blur_ember_drift.webp",
-      "preview": "preview/blur_ember_drift.webp",
-      "full": "full/blur_ember_drift.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 678164,
-      "dominant": "#821E18",
-      "accent": "#E0392C",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_tidal",
-      "title": "Tidal",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "teal",
-        "cyan",
-        "grain",
-        "soft"
-      ],
-      "thumb": "thumb/blur_tidal.webp",
-      "preview": "preview/blur_tidal.webp",
-      "full": "full/blur_tidal.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 627430,
-      "dominant": "#0F635E",
-      "accent": "#14B8A6",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_nocturne",
-      "title": "Nocturne",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "purple",
-        "violet",
-        "grain"
-      ],
-      "thumb": "thumb/blur_nocturne.webp",
-      "preview": "preview/blur_nocturne.webp",
-      "full": "full/blur_nocturne.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 673550,
-      "dominant": "#3C177D",
-      "accent": "#6D28D9",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_kiln",
-      "title": "Kiln",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "orange",
-        "amber",
-        "grain",
-        "warm"
-      ],
-      "thumb": "thumb/blur_kiln.webp",
-      "preview": "preview/blur_kiln.webp",
-      "full": "full/blur_kiln.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 678448,
-      "dominant": "#905607",
-      "accent": "#F59E0B",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_deep_current",
-      "title": "Deep Current",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "blue",
-        "grain",
-        "soft"
-      ],
-      "thumb": "thumb/blur_deep_current.webp",
-      "preview": "preview/blur_deep_current.webp",
-      "full": "full/blur_deep_current.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 678888,
-      "dominant": "#0F458E",
-      "accent": "#1D74F5",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_petal",
-      "title": "Petal",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "light",
-        "pink",
-        "pastel",
-        "soft",
-        "grain"
-      ],
-      "thumb": "thumb/blur_petal.webp",
-      "preview": "preview/blur_petal.webp",
-      "full": "full/blur_petal.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 459040,
-      "dominant": "#F4BFE4",
-      "accent": "#F472B6",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_haze",
-      "title": "Haze",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "light",
-        "grey",
-        "gray",
-        "neutral",
-        "soft"
-      ],
-      "thumb": "thumb/blur_haze.webp",
-      "preview": "preview/blur_haze.webp",
-      "full": "full/blur_haze.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 531222,
-      "dominant": "#C8D1DD",
-      "accent": "#96A5BA",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_verdant",
-      "title": "Verdant",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "green",
-        "grain",
-        "nature"
-      ],
-      "thumb": "thumb/blur_verdant.webp",
-      "preview": "preview/blur_verdant.webp",
-      "full": "full/blur_verdant.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 626384,
-      "dominant": "#147037",
-      "accent": "#22C55E",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_espresso",
-      "title": "Espresso",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "brown",
-        "coffee",
-        "warm",
-        "dark"
-      ],
-      "thumb": "thumb/solid_espresso.webp",
-      "preview": "preview/solid_espresso.webp",
-      "full": "full/solid_espresso.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 32232,
-      "dominant": "#2B1B14",
-      "accent": "#2B1B14",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_mocha",
-      "title": "Mocha",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "brown",
-        "mocha",
-        "warm",
-        "neutral",
         "earth"
       ],
-      "thumb": "thumb/solid_mocha.webp",
-      "preview": "preview/solid_mocha.webp",
-      "full": "full/solid_mocha.webp",
+      "thumb": "thumb/mesh_desert.webp",
+      "preview": "preview/mesh_desert.webp",
+      "full": "full/mesh_desert.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 24870,
-      "dominant": "#A47864",
-      "accent": "#A47864",
-      "topPick": true,
-      "addedAt": "2026-09-23"
+      "bytes": 1039660,
+      "dominant": "#D0B093",
+      "accent": "#B86B3B",
+      "topPick": false,
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_slate_blue",
-      "title": "Slate Blue",
+      "id": "mesh_tropic",
+      "title": "Tropic",
       "categories": [
-        "solid"
+        "mesh"
       ],
       "keywords": [
-        "blue",
-        "grey",
-        "gray",
-        "muted"
+        "teal",
+        "tropical",
+        "vivid"
       ],
-      "thumb": "thumb/solid_slate_blue.webp",
-      "preview": "preview/solid_slate_blue.webp",
-      "full": "full/solid_slate_blue.webp",
+      "thumb": "thumb/mesh_tropic.webp",
+      "preview": "preview/mesh_tropic.webp",
+      "full": "full/mesh_tropic.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 18740,
-      "dominant": "#334155",
-      "accent": "#334155",
+      "bytes": 1032084,
+      "dominant": "#4BB09E",
+      "accent": "#0FA6DE",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_deep_plum",
-      "title": "Deep Plum",
+      "id": "mesh_cherry_cola",
+      "title": "Cherry Cola",
       "categories": [
-        "solid"
+        "mesh"
       ],
       "keywords": [
-        "purple",
-        "plum",
-        "dark",
-        "rich"
+        "cherry",
+        "wine",
+        "dark"
       ],
-      "thumb": "thumb/solid_deep_plum.webp",
-      "preview": "preview/solid_deep_plum.webp",
-      "full": "full/solid_deep_plum.webp",
+      "thumb": "thumb/mesh_cherry_cola.webp",
+      "preview": "preview/mesh_cherry_cola.webp",
+      "full": "full/mesh_cherry_cola.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 15364,
-      "dominant": "#2E1065",
-      "accent": "#2E1065",
+      "bytes": 940892,
+      "dominant": "#943244",
+      "accent": "#E65F75",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_blush",
-      "title": "Blush",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "pink",
-        "light",
-        "soft",
-        "pastel"
-      ],
-      "thumb": "thumb/solid_blush.webp",
-      "preview": "preview/solid_blush.webp",
-      "full": "full/solid_blush.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 22532,
-      "dominant": "#F5D5D0",
-      "accent": "#F5D5D0",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_olive",
-      "title": "Olive",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "green",
-        "olive",
-        "earth",
-        "muted"
-      ],
-      "thumb": "thumb/solid_olive.webp",
-      "preview": "preview/solid_olive.webp",
-      "full": "full/solid_olive.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 10810,
-      "dominant": "#3F4A2E",
-      "accent": "#3F4A2E",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_steel",
-      "title": "Steel",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "grey",
-        "gray",
-        "neutral",
-        "mid"
-      ],
-      "thumb": "thumb/solid_steel.webp",
-      "preview": "preview/solid_steel.webp",
-      "full": "full/solid_steel.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 16980,
-      "dominant": "#6B7280",
-      "accent": "#6B7280",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_cream",
-      "title": "Cream",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "white",
-        "cream",
-        "light",
-        "warm"
-      ],
-      "thumb": "thumb/solid_cream.webp",
-      "preview": "preview/solid_cream.webp",
-      "full": "full/solid_cream.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 12520,
-      "dominant": "#FAF6EF",
-      "accent": "#FAF6EF",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_peach_sunset",
-      "title": "Peach Sunset",
+      "id": "grad_red_dusk",
+      "title": "Red Dusk",
       "categories": [
         "gradient"
       ],
       "keywords": [
-        "light",
-        "peach",
-        "orange",
-        "sunset",
-        "warm"
+        "red",
+        "black",
+        "dark"
       ],
-      "thumb": "thumb/gradient_peach_sunset.webp",
-      "preview": "preview/gradient_peach_sunset.webp",
-      "full": "full/gradient_peach_sunset.webp",
+      "thumb": "thumb/grad_red_dusk.webp",
+      "preview": "preview/grad_red_dusk.webp",
+      "full": "full/grad_red_dusk.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 121752,
-      "dominant": "#FEC9B3",
-      "accent": "#FF8060",
+      "bytes": 1128696,
+      "dominant": "#822413",
+      "accent": "#FE5C35",
       "topPick": true,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_midnight_sapphire",
-      "title": "Midnight Sapphire",
+      "id": "grad_deep_space",
+      "title": "Deep Blue",
       "categories": [
         "gradient"
       ],
       "keywords": [
-        "dark",
         "blue",
         "navy",
-        "midnight",
-        "deep"
+        "dark"
       ],
-      "thumb": "thumb/gradient_midnight_sapphire.webp",
-      "preview": "preview/gradient_midnight_sapphire.webp",
-      "full": "full/gradient_midnight_sapphire.webp",
+      "thumb": "thumb/grad_deep_space.webp",
+      "preview": "preview/grad_deep_space.webp",
+      "full": "full/grad_deep_space.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 151496,
-      "dominant": "#0D1A3D",
-      "accent": "#1E3988",
+      "bytes": 1287452,
+      "dominant": "#2E4E90",
+      "accent": "#1F51D9",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_lavender_haze",
-      "title": "Lavender Haze",
+      "id": "grad_peachy_keen",
+      "title": "Peachy",
       "categories": [
         "gradient"
       ],
       "keywords": [
+        "peach",
         "light",
-        "purple",
-        "lavender",
-        "pastel",
-        "soft"
-      ],
-      "thumb": "thumb/gradient_lavender_haze.webp",
-      "preview": "preview/gradient_lavender_haze.webp",
-      "full": "full/gradient_lavender_haze.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 151406,
-      "dominant": "#DCC1FE",
-      "accent": "#A957F7",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_mint_cream",
-      "title": "Mint Cream",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "green",
-        "mint",
-        "fresh",
-        "pastel"
-      ],
-      "thumb": "thumb/gradient_mint_cream.webp",
-      "preview": "preview/gradient_mint_cream.webp",
-      "full": "full/gradient_mint_cream.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 164730,
-      "dominant": "#C6F1DA",
-      "accent": "#39D49A",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_coral_blush",
-      "title": "Coral Blush",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "pink",
-        "coral",
-        "soft",
-        "pastel"
-      ],
-      "thumb": "thumb/gradient_coral_blush.webp",
-      "preview": "preview/gradient_coral_blush.webp",
-      "full": "full/gradient_coral_blush.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 123252,
-      "dominant": "#FECFD3",
-      "accent": "#FC7387",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_sunset_gold",
-      "title": "Sunset Gold",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "gold",
-        "orange",
-        "sunset",
         "warm"
       ],
-      "thumb": "thumb/gradient_sunset_gold.webp",
-      "preview": "preview/gradient_sunset_gold.webp",
-      "full": "full/gradient_sunset_gold.webp",
+      "thumb": "thumb/grad_peachy_keen.webp",
+      "preview": "preview/grad_peachy_keen.webp",
+      "full": "full/grad_peachy_keen.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 157134,
-      "dominant": "#6E4B1D",
-      "accent": "#FBB046",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_rose_gold",
-      "title": "Rose Gold",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "rose gold",
-        "pink",
-        "neutral",
-        "premium"
-      ],
-      "thumb": "thumb/gradient_rose_gold.webp",
-      "preview": "preview/gradient_rose_gold.webp",
-      "full": "full/gradient_rose_gold.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 147298,
-      "dominant": "#F7DFD5",
-      "accent": "#E9B5A1",
+      "bytes": 1248538,
+      "dominant": "#FDD1AA",
+      "accent": "#FB933E",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_arctic",
-      "title": "Arctic",
+      "id": "grad_mono",
+      "title": "Mono",
       "categories": [
         "gradient"
       ],
       "keywords": [
-        "light",
-        "blue",
-        "ice",
-        "cool",
-        "sky"
-      ],
-      "thumb": "thumb/gradient_arctic.webp",
-      "preview": "preview/gradient_arctic.webp",
-      "full": "full/gradient_arctic.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 159480,
-      "dominant": "#B1D3EE",
-      "accent": "#0C85C8",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_cyber_lime",
-      "title": "Cyber Lime",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "green",
-        "lime",
-        "neon",
-        "bright"
-      ],
-      "thumb": "thumb/gradient_cyber_lime.webp",
-      "preview": "preview/gradient_cyber_lime.webp",
-      "full": "full/gradient_cyber_lime.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 154266,
-      "dominant": "#41611B",
-      "accent": "#A0E235",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_ocean_depth",
-      "title": "Ocean Depth",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "cyan",
-        "blue",
-        "ocean",
-        "deep"
-      ],
-      "thumb": "thumb/gradient_ocean_depth.webp",
-      "preview": "preview/gradient_ocean_depth.webp",
-      "full": "full/gradient_ocean_depth.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 162980,
-      "dominant": "#064C5C",
-      "accent": "#06B3D1",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_mocha_mousse",
-      "title": "Mocha Mousse",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "brown",
-        "mocha",
-        "earth",
-        "warm",
+        "grey",
+        "monochrome",
         "neutral"
       ],
-      "thumb": "thumb/gradient_mocha_mousse.webp",
-      "preview": "preview/gradient_mocha_mousse.webp",
-      "full": "full/gradient_mocha_mousse.webp",
+      "thumb": "thumb/grad_mono.webp",
+      "preview": "preview/grad_mono.webp",
+      "full": "full/grad_mono.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 154632,
-      "dominant": "#4F382D",
-      "accent": "#A27663",
-      "topPick": true,
-      "addedAt": "2026-09-23"
+      "bytes": 1306654,
+      "dominant": "#A3A3A8",
+      "accent": "#9B9CA5",
+      "topPick": false,
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_graphite_steel",
-      "title": "Graphite Steel",
+      "id": "grad_violet_hour",
+      "title": "Violet Hour",
       "categories": [
         "gradient"
       ],
       "keywords": [
-        "light",
-        "grey",
-        "gray",
-        "steel",
-        "neutral",
-        "mono"
-      ],
-      "thumb": "thumb/gradient_graphite_steel.webp",
-      "preview": "preview/gradient_graphite_steel.webp",
-      "full": "full/gradient_graphite_steel.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 168336,
-      "dominant": "#C2C7CE",
-      "accent": "#49576B",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_dusk_drift",
-      "title": "Dusk Drift",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "pink",
-        "magenta",
-        "dusk",
-        "diagonal"
-      ],
-      "thumb": "thumb/gradient_dusk_drift.webp",
-      "preview": "preview/gradient_dusk_drift.webp",
-      "full": "full/gradient_dusk_drift.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 154480,
-      "dominant": "#61153A",
-      "accent": "#DB2777",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_copper_dawn",
-      "title": "Copper Dawn",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "copper",
-        "bronze",
-        "warm",
-        "diagonal"
-      ],
-      "thumb": "thumb/gradient_copper_dawn.webp",
-      "preview": "preview/gradient_copper_dawn.webp",
-      "full": "full/gradient_copper_dawn.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 153684,
-      "dominant": "#58311A",
-      "accent": "#C2703D",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_aurora",
-      "title": "Aurora",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "aurora",
-        "teal",
         "purple",
-        "green",
-        "grain"
-      ],
-      "thumb": "thumb/blur_aurora.webp",
-      "preview": "preview/blur_aurora.webp",
-      "full": "full/blur_aurora.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 687808,
-      "dominant": "#6191D5",
-      "accent": "#2CCFEE",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_sunset_drift",
-      "title": "Sunset Drift",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "sunset",
         "pink",
-        "orange",
-        "warm",
-        "grain"
+        "evening"
       ],
-      "thumb": "thumb/blur_sunset_drift.webp",
-      "preview": "preview/blur_sunset_drift.webp",
-      "full": "full/blur_sunset_drift.webp",
+      "thumb": "thumb/grad_violet_hour.webp",
+      "preview": "preview/grad_violet_hour.webp",
+      "full": "full/grad_violet_hour.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 677340,
-      "dominant": "#D57941",
-      "accent": "#F59E0B",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_cotton_candy",
-      "title": "Cotton Candy",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "light",
-        "pastel",
-        "pink",
-        "blue",
-        "soft",
-        "grain"
-      ],
-      "thumb": "thumb/blur_cotton_candy.webp",
-      "preview": "preview/blur_cotton_candy.webp",
-      "full": "full/blur_cotton_candy.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 461834,
-      "dominant": "#E0BEEA",
-      "accent": "#97C5FC",
+      "bytes": 1288966,
+      "dominant": "#8A4088",
+      "accent": "#BE25D1",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "blur_mocha_swirl",
-      "title": "Mocha Swirl",
+      "id": "grad_sea_glass",
+      "title": "Sea Glass",
       "categories": [
-        "blur"
+        "gradient"
       ],
       "keywords": [
-        "dark",
-        "brown",
-        "mocha",
-        "earth",
-        "warm",
-        "grain"
-      ],
-      "thumb": "thumb/blur_mocha_swirl.webp",
-      "preview": "preview/blur_mocha_swirl.webp",
-      "full": "full/blur_mocha_swirl.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 704976,
-      "dominant": "#8E705F",
-      "accent": "#A47763",
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_obsidian",
-      "title": "Obsidian",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "grey",
-        "gray",
-        "black",
-        "subtle",
-        "mono",
-        "grain"
-      ],
-      "thumb": "thumb/blur_obsidian.webp",
-      "preview": "preview/blur_obsidian.webp",
-      "full": "full/blur_obsidian.webp",
-      "width": 1440,
-      "height": 3200,
-      "bytes": 524872,
-      "dominant": "#35353B",
-      "accent": "#4B4C55",
-      "topPick": false,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_coral_reef",
-      "title": "Coral Reef",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "coral",
         "teal",
+        "mint",
+        "light"
+      ],
+      "thumb": "thumb/grad_sea_glass.webp",
+      "preview": "preview/grad_sea_glass.webp",
+      "full": "full/grad_sea_glass.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 1215874,
+      "dominant": "#9DE5D9",
+      "accent": "#129589",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_citrus",
+      "title": "Citrus",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "yellow",
+        "orange",
+        "bright"
+      ],
+      "thumb": "thumb/grad_citrus.webp",
+      "preview": "preview/grad_citrus.webp",
+      "full": "full/grad_citrus.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 1239904,
+      "dominant": "#F9C458",
+      "accent": "#FAC814",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_blackout",
+      "title": "Blackout",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "black",
+        "grey",
+        "amoled"
+      ],
+      "thumb": "thumb/grad_blackout.webp",
+      "preview": "preview/grad_blackout.webp",
+      "full": "full/grad_blackout.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 1012922,
+      "dominant": "#18181B",
+      "accent": "#3B3B42",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "aurora_borealis",
+      "title": "Borealis",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "northern lights",
+        "green",
+        "night"
+      ],
+      "thumb": "thumb/aurora_borealis.webp",
+      "preview": "preview/aurora_borealis.webp",
+      "full": "full/aurora_borealis.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 216064,
+      "dominant": "#1E4A49",
+      "accent": "#26BBA9",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "aurora_violet",
+      "title": "Violet Veil",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "purple",
         "pink",
-        "grain"
+        "night"
       ],
-      "thumb": "thumb/blur_coral_reef.webp",
-      "preview": "preview/blur_coral_reef.webp",
-      "full": "full/blur_coral_reef.webp",
+      "thumb": "thumb/aurora_violet.webp",
+      "preview": "preview/aurora_violet.webp",
+      "full": "full/aurora_violet.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 684186,
-      "dominant": "#80A5A1",
-      "accent": "#2DD4BF",
+      "bytes": 205992,
+      "dominant": "#492A52",
+      "accent": "#A973DC",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "blur_peach_glow",
-      "title": "Peach Glow",
+      "id": "aurora_crimson",
+      "title": "Crimson Sky",
       "categories": [
-        "blur"
+        "aurora"
       ],
       "keywords": [
-        "light",
-        "peach",
-        "warm",
-        "soft",
-        "pastel",
-        "grain"
+        "red",
+        "aurora",
+        "dark"
       ],
-      "thumb": "thumb/blur_peach_glow.webp",
-      "preview": "preview/blur_peach_glow.webp",
-      "full": "full/blur_peach_glow.webp",
+      "thumb": "thumb/aurora_crimson.webp",
+      "preview": "preview/aurora_crimson.webp",
+      "full": "full/aurora_crimson.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 412384,
-      "dominant": "#FDBF98",
-      "accent": "#FDBA76",
+      "bytes": 206806,
+      "dominant": "#531715",
+      "accent": "#E04433",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "blur_royal",
-      "title": "Royal",
+      "id": "aurora_arctic",
+      "title": "Arctic Night",
       "categories": [
-        "blur"
+        "aurora"
       ],
       "keywords": [
-        "dark",
         "blue",
-        "indigo",
-        "royal",
-        "premium",
-        "grain"
+        "cyan",
+        "cold"
       ],
-      "thumb": "thumb/blur_royal.webp",
-      "preview": "preview/blur_royal.webp",
-      "full": "full/blur_royal.webp",
+      "thumb": "thumb/aurora_arctic.webp",
+      "preview": "preview/aurora_arctic.webp",
+      "full": "full/aurora_arctic.webp",
       "width": 1440,
       "height": 3200,
-      "bytes": 675772,
-      "dominant": "#4C4EAC",
-      "accent": "#4F46E5",
+      "bytes": 220376,
+      "dominant": "#184656",
+      "accent": "#56C4D4",
       "topPick": false,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "aurora_dawn",
+      "title": "Polar Dawn",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "green",
+        "gold",
+        "dawn"
+      ],
+      "thumb": "thumb/aurora_dawn.webp",
+      "preview": "preview/aurora_dawn.webp",
+      "full": "full/aurora_dawn.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 216228,
+      "dominant": "#274A30",
+      "accent": "#7BDEA0",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_chrome_moon",
+      "title": "Chrome Moon",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "chrome",
+        "sphere",
+        "metal",
+        "black"
+      ],
+      "thumb": "thumb/orb_chrome_moon.webp",
+      "preview": "preview/orb_chrome_moon.webp",
+      "full": "full/orb_chrome_moon.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 274242,
+      "dominant": "#2A2A2C",
+      "accent": "#CACAD0",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_red_on_red",
+      "title": "Red on Red",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "red",
+        "sphere",
+        "monochrome"
+      ],
+      "thumb": "thumb/orb_red_on_red.webp",
+      "preview": "preview/orb_red_on_red.webp",
+      "full": "full/orb_red_on_red.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 282932,
+      "dominant": "#BA201A",
+      "accent": "#FB2B22",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_trio",
+      "title": "Trio",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "spheres",
+        "pastel",
+        "playful"
+      ],
+      "thumb": "thumb/orb_trio.webp",
+      "preview": "preview/orb_trio.webp",
+      "full": "full/orb_trio.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 289606,
+      "dominant": "#DBD6D0",
+      "accent": "#FAD871",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_black_pearl",
+      "title": "Black Pearl",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "black",
+        "glossy",
+        "minimal"
+      ],
+      "thumb": "thumb/orb_black_pearl.webp",
+      "preview": "preview/orb_black_pearl.webp",
+      "full": "full/orb_black_pearl.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 279956,
+      "dominant": "#171719",
+      "accent": "#2B2E32",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_stack",
+      "title": "Stack",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "stack",
+        "balance",
+        "sculpture"
+      ],
+      "thumb": "thumb/orb_stack.webp",
+      "preview": "preview/orb_stack.webp",
+      "full": "full/orb_stack.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 285896,
+      "dominant": "#26181A",
+      "accent": "#FE2E26",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_clay_sun",
+      "title": "Clay Sun",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "clay",
+        "terracotta",
+        "warm"
+      ],
+      "thumb": "thumb/orb_clay_sun.webp",
+      "preview": "preview/orb_clay_sun.webp",
+      "full": "full/orb_clay_sun.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 283006,
+      "dominant": "#CFB59D",
+      "accent": "#EF7955",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_gold_drop",
+      "title": "Gold Drop",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "gold",
+        "luxury",
+        "sphere"
+      ],
+      "thumb": "thumb/orb_gold_drop.webp",
+      "preview": "preview/orb_gold_drop.webp",
+      "full": "full/orb_gold_drop.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 284066,
+      "dominant": "#2E2316",
+      "accent": "#E5A32B",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_ocean_pair",
+      "title": "Pair",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "blue",
+        "two",
+        "calm"
+      ],
+      "thumb": "thumb/orb_ocean_pair.webp",
+      "preview": "preview/orb_ocean_pair.webp",
+      "full": "full/orb_ocean_pair.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 285180,
+      "dominant": "#27354B",
+      "accent": "#3E86FE",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_red_sun",
+      "title": "Red Sun",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "sun",
+        "red",
+        "halftone"
+      ],
+      "thumb": "thumb/dots_red_sun.webp",
+      "preview": "preview/dots_red_sun.webp",
+      "full": "full/dots_red_sun.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 516112,
+      "dominant": "#350C0D",
+      "accent": "#CB1F18",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_brand_x",
+      "title": "Dot X",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "x",
+        "logo",
+        "brand",
+        "dotx"
+      ],
+      "thumb": "thumb/dots_brand_x.webp",
+      "preview": "preview/dots_brand_x.webp",
+      "full": "full/dots_brand_x.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 370732,
+      "dominant": "#210C0C",
+      "accent": "#931B15",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_fade_white",
+      "title": "Dot Fade",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "fade",
+        "white",
+        "minimal"
+      ],
+      "thumb": "thumb/dots_fade_white.webp",
+      "preview": "preview/dots_fade_white.webp",
+      "full": "full/dots_fade_white.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 605842,
+      "dominant": "#D3D1CD",
+      "accent": "#E6E3DE",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_wave",
+      "title": "Dot Wave",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "wave",
+        "red",
+        "black"
+      ],
+      "thumb": "thumb/dots_wave.webp",
+      "preview": "preview/dots_wave.webp",
+      "full": "full/dots_wave.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 594740,
+      "dominant": "#350F0F",
+      "accent": "#B01E18",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_noise",
+      "title": "Static",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "noise",
+        "texture",
+        "white"
+      ],
+      "thumb": "thumb/dots_noise.webp",
+      "preview": "preview/dots_noise.webp",
+      "full": "full/dots_noise.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 694390,
+      "dominant": "#353536",
+      "accent": "#9A999C",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_rings",
+      "title": "Ripple",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "rings",
+        "ripple",
+        "red"
+      ],
+      "thumb": "thumb/dots_rings.webp",
+      "preview": "preview/dots_rings.webp",
+      "full": "full/dots_rings.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 609584,
+      "dominant": "#D1332D",
+      "accent": "#D7231B",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_topo_black",
+      "title": "Contour",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "topographic",
+        "map",
+        "black"
+      ],
+      "thumb": "thumb/lines_topo_black.webp",
+      "preview": "preview/lines_topo_black.webp",
+      "full": "full/lines_topo_black.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 520718,
+      "dominant": "#141415",
+      "accent": "#141415",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_topo_bone",
+      "title": "Survey",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "topographic",
+        "map",
+        "light"
+      ],
+      "thumb": "thumb/lines_topo_bone.webp",
+      "preview": "preview/lines_topo_bone.webp",
+      "full": "full/lines_topo_bone.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 451434,
+      "dominant": "#E9E6E2",
+      "accent": "#E4D5D0",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_topo_red",
+      "title": "Terrain",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "topographic",
+        "red"
+      ],
+      "thumb": "thumb/lines_topo_red.webp",
+      "preview": "preview/lines_topo_red.webp",
+      "full": "full/lines_topo_red.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 795766,
+      "dominant": "#D0322B",
+      "accent": "#D51D15",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_orbit",
+      "title": "Orbit",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "circles",
+        "orbit",
+        "rings"
+      ],
+      "thumb": "thumb/lines_orbit.webp",
+      "preview": "preview/lines_orbit.webp",
+      "full": "full/lines_orbit.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 718782,
+      "dominant": "#181719",
+      "accent": "#291718",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_dune",
+      "title": "Dune",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "sand",
+        "dune",
+        "warm"
+      ],
+      "thumb": "thumb/lines_dune.webp",
+      "preview": "preview/lines_dune.webp",
+      "full": "full/lines_dune.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 744590,
+      "dominant": "#DCCEB8",
+      "accent": "#D7BEA6",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_midnight",
+      "title": "Isobar",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "blue",
+        "map",
+        "night"
+      ],
+      "thumb": "thumb/lines_midnight.webp",
+      "preview": "preview/lines_midnight.webp",
+      "full": "full/lines_midnight.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 613946,
+      "dominant": "#0A1120",
+      "accent": "#121E33",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_bauhaus_sun",
+      "title": "Bauhaus Sun",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "bauhaus",
+        "circle",
+        "red"
+      ],
+      "thumb": "thumb/geo_bauhaus_sun.webp",
+      "preview": "preview/geo_bauhaus_sun.webp",
+      "full": "full/geo_bauhaus_sun.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 467368,
+      "dominant": "#BCB0A9",
+      "accent": "#D3160E",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_red_monolith",
+      "title": "Monolith",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "minimal",
+        "red",
+        "black"
+      ],
+      "thumb": "thumb/geo_red_monolith.webp",
+      "preview": "preview/geo_red_monolith.webp",
+      "full": "full/geo_red_monolith.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 529268,
+      "dominant": "#541817",
+      "accent": "#DE271E",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_quarter",
+      "title": "Quarters",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "shapes",
+        "bauhaus",
+        "pattern"
+      ],
+      "thumb": "thumb/geo_quarter.webp",
+      "preview": "preview/geo_quarter.webp",
+      "full": "full/geo_quarter.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 556670,
+      "dominant": "#BDA39A",
+      "accent": "#D51810",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_rings",
+      "title": "Rings",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "rings",
+        "circles",
+        "minimal"
+      ],
+      "thumb": "thumb/geo_rings.webp",
+      "preview": "preview/geo_rings.webp",
+      "full": "full/geo_rings.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 560136,
+      "dominant": "#150E0F",
+      "accent": "#E5281F",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_split",
+      "title": "Split",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "split",
+        "two tone",
+        "red",
+        "white"
+      ],
+      "thumb": "thumb/geo_split.webp",
+      "preview": "preview/geo_split.webp",
+      "full": "full/geo_split.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 465116,
+      "dominant": "#DCA9A1",
+      "accent": "#E2231A",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_stairs",
+      "title": "Steps",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "steps",
+        "blocks",
+        "progress"
+      ],
+      "thumb": "thumb/geo_stairs.webp",
+      "preview": "preview/geo_stairs.webp",
+      "full": "full/geo_stairs.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 526994,
+      "dominant": "#5A3639",
+      "accent": "#E8271F",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "space_red_giant",
+      "title": "Red Giant",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "planet",
+        "red",
+        "space"
+      ],
+      "thumb": "thumb/space_red_giant.webp",
+      "preview": "preview/space_red_giant.webp",
+      "full": "full/space_red_giant.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 219732,
+      "dominant": "#3B0B09",
+      "accent": "#F45C3E",
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "space_ice_world",
+      "title": "Ice World",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "planet",
+        "blue",
+        "cold"
+      ],
+      "thumb": "thumb/space_ice_world.webp",
+      "preview": "preview/space_ice_world.webp",
+      "full": "full/space_ice_world.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 252956,
+      "dominant": "#283F59",
+      "accent": "#295FB7",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "space_gas_giant",
+      "title": "Gas Giant",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "jupiter",
+        "planet",
+        "bands"
+      ],
+      "thumb": "thumb/space_gas_giant.webp",
+      "preview": "preview/space_gas_giant.webp",
+      "full": "full/space_gas_giant.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 216320,
+      "dominant": "#4E3F31",
+      "accent": "#926642",
+      "topPick": false,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "space_violet_moon",
+      "title": "Violet Moon",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "moon",
+        "purple",
+        "night"
+      ],
+      "thumb": "thumb/space_violet_moon.webp",
+      "preview": "preview/space_violet_moon.webp",
+      "full": "full/space_violet_moon.webp",
+      "width": 1440,
+      "height": 3200,
+      "bytes": 243714,
+      "dominant": "#2E1547",
+      "accent": "#9D1DAA",
+      "topPick": false,
+      "addedAt": "2026-10-08"
     }
   ]
 }

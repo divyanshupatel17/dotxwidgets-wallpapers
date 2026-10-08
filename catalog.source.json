@@ -1,948 +1,1368 @@
 {
   "_comment": "Authored input. Edit this, then run `npm run build` to regenerate catalog.json. Never hand-edit catalog.json: the build overwrites it. Ids are permanent and never reused; a re-cut wallpaper gets a new id.",
   "schema": 1,
-  "version": 3,
-  "cdnBase": "https://cdn.jsdelivr.net/gh/divyanshupatel17/dotxwidgets-wallpapers@v3/wallpapers/",
+  "version": 4,
+  "cdnBase": "https://cdn.jsdelivr.net/gh/divyanshupatel17/dotxwidgets-wallpapers@v4/wallpapers/",
   "categories": [
     {
-      "id": "solid",
-      "label": "Solid",
+      "id": "motivation",
+      "label": "Motivation",
       "order": 1,
       "keywords": [
-        "flat",
-        "plain",
-        "single colour",
-        "single color",
-        "amoled",
-        "oled",
-        "pure black",
-        "minimal"
+        "quote",
+        "quotes",
+        "text",
+        "words",
+        "inspiration",
+        "typography",
+        "mindset"
       ]
     },
     {
-      "id": "gradient",
-      "label": "Gradient",
+      "id": "amoled",
+      "label": "AMOLED",
       "order": 2,
       "keywords": [
-        "fade",
-        "two tone",
-        "blend",
-        "ramp",
-        "colour",
-        "color"
+        "black",
+        "oled",
+        "dark",
+        "battery",
+        "minimal",
+        "pure black"
       ]
     },
     {
-      "id": "blur",
-      "label": "Blur Grainy",
+      "id": "fluid",
+      "label": "Liquid",
       "order": 3,
       "keywords": [
-        "grain",
-        "grainy",
-        "bokeh",
-        "soft",
-        "defocus",
-        "noise",
-        "frosted"
+        "fluid",
+        "silk",
+        "liquid",
+        "flow",
+        "satin",
+        "abstract"
+      ]
+    },
+    {
+      "id": "3d",
+      "label": "3D",
+      "order": 4,
+      "keywords": [
+        "3d",
+        "sphere",
+        "orb",
+        "render",
+        "object",
+        "chrome"
       ]
     },
     {
       "id": "dot_matrix",
       "label": "Dot Matrix",
-      "order": 4,
+      "order": 5,
       "keywords": [
         "dots",
         "grid",
         "matrix",
         "halftone",
+        "led",
         "pattern"
       ]
     },
     {
       "id": "mesh",
       "label": "Mesh",
-      "order": 5,
+      "order": 6,
       "keywords": [
         "mesh",
-        "warp",
-        "flow",
-        "liquid",
-        "wave"
+        "blend",
+        "soft",
+        "colourful",
+        "colorful",
+        "pastel"
       ]
     },
     {
-      "id": "duotone",
-      "label": "Duotone",
-      "order": 6,
+      "id": "aurora",
+      "label": "Aurora",
+      "order": 7,
       "keywords": [
-        "duotone",
-        "two tone",
-        "split",
-        "contrast"
+        "aurora",
+        "northern lights",
+        "sky",
+        "night",
+        "glow"
+      ]
+    },
+    {
+      "id": "space",
+      "label": "Space",
+      "order": 8,
+      "keywords": [
+        "space",
+        "planet",
+        "stars",
+        "galaxy",
+        "cosmos"
+      ]
+    },
+    {
+      "id": "lines",
+      "label": "Lines",
+      "order": 9,
+      "keywords": [
+        "lines",
+        "topographic",
+        "contour",
+        "map",
+        "pattern"
+      ]
+    },
+    {
+      "id": "geometric",
+      "label": "Geometric",
+      "order": 10,
+      "keywords": [
+        "geometric",
+        "shapes",
+        "bauhaus",
+        "circles",
+        "art"
+      ]
+    },
+    {
+      "id": "gradient",
+      "label": "Gradient",
+      "order": 11,
+      "keywords": [
+        "gradient",
+        "fade",
+        "blend",
+        "colour",
+        "color",
+        "smooth"
       ]
     }
   ],
   "wallpapers": [
     {
-      "id": "solid_true_black",
-      "title": "True Black",
+      "id": "mot_discipline_black",
+      "title": "Discipline",
       "categories": [
-        "solid"
+        "motivation"
       ],
       "keywords": [
-        "amoled",
-        "oled",
-        "pure black",
-        "battery"
+        "discipline",
+        "focus",
+        "black"
       ],
       "topPick": true,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_charcoal",
-      "title": "Charcoal",
+      "id": "mot_do_it_anyway_red",
+      "title": "Do It Anyway",
       "categories": [
-        "solid"
+        "motivation"
       ],
       "keywords": [
-        "dark",
-        "grey",
-        "gray",
-        "near black"
+        "action",
+        "courage",
+        "red"
       ],
-      "addedAt": "2026-09-23"
+      "topPick": true,
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_graphite",
-      "title": "Graphite",
+      "id": "mot_quiet_work_white",
+      "title": "Quiet Work",
       "categories": [
-        "solid"
+        "motivation"
       ],
       "keywords": [
-        "dark",
-        "grey",
-        "gray",
-        "slate"
+        "work",
+        "hustle",
+        "white"
       ],
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_ink_navy",
-      "title": "Ink Navy",
+      "id": "mot_less_scroll_black",
+      "title": "Less Scroll",
       "categories": [
-        "solid"
+        "motivation"
       ],
       "keywords": [
-        "dark",
+        "phone",
+        "mindful",
+        "detox",
+        "black"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_one_more_red",
+      "title": "One More",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "gym",
+        "fitness",
+        "grind",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_small_steps_white",
+      "title": "Small Steps",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "progress",
+        "habit",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_focus_black",
+      "title": "Focus",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "focus",
+        "study",
+        "minimal",
+        "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_build_it_red",
+      "title": "Build It",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "build",
+        "create",
+        "founder",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_no_zero_days_white",
+      "title": "No Zero Days",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "consistency",
+        "habit",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_stay_hungry_black",
+      "title": "Stay Hungry",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "ambition",
+        "drive",
+        "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_start_now_red",
+      "title": "Start Now",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "start",
+        "procrastination",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_progress_white",
+      "title": "Progress",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "progress",
+        "perfection",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_make_it_happen_serif",
+      "title": "Make It Happen",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "elegant",
+        "serif",
+        "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_trust_process_serif",
+      "title": "Trust the Process",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "patience",
+        "serif",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_be_kind_serif",
+      "title": "Be Kind",
+      "categories": [
+        "motivation"
+      ],
+      "keywords": [
+        "kind",
+        "calm",
+        "serif",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_dot_keep_going",
+      "title": "Keep Going",
+      "categories": [
+        "motivation",
+        "dot_matrix"
+      ],
+      "keywords": [
+        "dots",
+        "led",
+        "black"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_dot_dream_big",
+      "title": "Dream Big",
+      "categories": [
+        "motivation",
+        "dot_matrix"
+      ],
+      "keywords": [
+        "dots",
+        "led",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mot_dot_no_limits",
+      "title": "No Limits",
+      "categories": [
+        "motivation",
+        "dot_matrix"
+      ],
+      "keywords": [
+        "dots",
+        "led",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_eclipse",
+      "title": "Eclipse",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "eclipse",
+        "ring",
+        "red",
+        "black"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_eclipse_ice",
+      "title": "Ice Eclipse",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "eclipse",
         "blue",
-        "midnight"
+        "black"
       ],
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_signal_red",
-      "title": "Signal Red",
+      "id": "amoled_horizon",
+      "title": "Horizon",
       "categories": [
-        "solid"
+        "amoled"
+      ],
+      "keywords": [
+        "horizon",
+        "line",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_horizon_gold",
+      "title": "Gold Horizon",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "horizon",
+        "gold",
+        "warm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_ember_orb",
+      "title": "Ember",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "orb",
+        "glow",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_violet_orb",
+      "title": "Violet Orb",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "orb",
+        "purple",
+        "glow"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_red_line",
+      "title": "Red Line",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "line",
+        "minimal",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_dot_rise",
+      "title": "Dot Rise",
+      "categories": [
+        "amoled",
+        "dot_matrix"
+      ],
+      "keywords": [
+        "dots",
+        "grid",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_arcs",
+      "title": "Arcs",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "arcs",
+        "circles",
+        "minimal"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_stardust",
+      "title": "Stardust",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "stars",
+        "space",
+        "night"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_crimson_silk",
+      "title": "Crimson Silk",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "silk",
+        "red",
+        "liquid",
+        "dark"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_obsidian",
+      "title": "Obsidian",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "chrome",
+        "black",
+        "metal",
+        "liquid"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_liquid_gold",
+      "title": "Liquid Gold",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "gold",
+        "luxury",
+        "warm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_abyss",
+      "title": "Abyss",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "ocean",
+        "blue",
+        "deep"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_amethyst",
+      "title": "Amethyst",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "purple",
+        "violet",
+        "silk"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_pearl",
+      "title": "Pearl",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "white",
+        "light",
+        "pearl",
+        "soft"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_rose_satin",
+      "title": "Rose Satin",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "pink",
+        "rose",
+        "satin"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_emerald",
+      "title": "Emerald",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "green",
+        "emerald",
+        "deep"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_holo",
+      "title": "Holo",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "iridescent",
+        "holographic",
+        "pastel"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_lava",
+      "title": "Lava",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "lava",
+        "fire",
+        "orange"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_sunset_bloom",
+      "title": "Sunset Bloom",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "sunset",
+        "warm",
+        "orange",
+        "pink"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_nordic",
+      "title": "Nordic",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "cool",
+        "blue",
+        "calm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_peach_fizz",
+      "title": "Peach Fizz",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "peach",
+        "pastel",
+        "light"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_midnight_city",
+      "title": "Midnight City",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "night",
+        "neon",
+        "dark"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_matcha",
+      "title": "Matcha",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "green",
+        "fresh",
+        "soft"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_red_alert",
+      "title": "Red Alert",
+      "categories": [
+        "mesh"
       ],
       "keywords": [
         "red",
         "bold",
-        "bright"
+        "black"
       ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_bone",
-      "title": "Bone",
+      "id": "mesh_lilac_dream",
+      "title": "Lilac Dream",
       "categories": [
-        "solid"
+        "mesh"
       ],
       "keywords": [
-        "white",
-        "light",
-        "cream",
-        "off white"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_sand",
-      "title": "Sand",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "beige",
-        "tan",
-        "light",
-        "warm"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_forest",
-      "title": "Forest",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "green",
-        "dark",
-        "deep"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_black_teal",
-      "title": "Black Teal",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "teal",
-        "green",
-        "fade"
-      ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_black_crimson",
-      "title": "Black Crimson",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "red",
-        "fade"
-      ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_black_violet",
-      "title": "Black Violet",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
+        "lilac",
         "purple",
-        "violet",
-        "fade"
+        "pastel"
       ],
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_black_amber",
-      "title": "Black Amber",
+      "id": "mesh_desert",
+      "title": "Desert",
       "categories": [
-        "gradient"
+        "mesh"
       ],
       "keywords": [
-        "dark",
-        "orange",
-        "amber",
-        "gold"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_black_azure",
-      "title": "Black Azure",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "blue",
-        "fade"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_white_citron",
-      "title": "White Citron",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "white",
-        "yellow",
-        "bright"
-      ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_white_rose",
-      "title": "White Rose",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "pink",
-        "rose",
-        "soft"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_cream_sand",
-      "title": "Cream Sand",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
+        "sand",
         "beige",
-        "tan",
-        "warm",
-        "neutral"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_slate_mist",
-      "title": "Slate Mist",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "grey",
-        "gray",
-        "cool",
-        "neutral"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_ink_ocean",
-      "title": "Ink Ocean",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "blue",
-        "cyan",
-        "deep"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_ember",
-      "title": "Ember",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "orange",
-        "fire",
-        "warm"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_moss",
-      "title": "Moss",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "green",
-        "nature"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_ember_drift",
-      "title": "Ember Drift",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "red",
-        "grain",
-        "soft",
-        "bokeh"
-      ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_tidal",
-      "title": "Tidal",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "teal",
-        "cyan",
-        "grain",
-        "soft"
-      ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_nocturne",
-      "title": "Nocturne",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "purple",
-        "violet",
-        "grain"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_kiln",
-      "title": "Kiln",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "orange",
-        "amber",
-        "grain",
-        "warm"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_deep_current",
-      "title": "Deep Current",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "blue",
-        "grain",
-        "soft"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_petal",
-      "title": "Petal",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "light",
-        "pink",
-        "pastel",
-        "soft",
-        "grain"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_haze",
-      "title": "Haze",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "light",
-        "grey",
-        "gray",
-        "neutral",
-        "soft"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_verdant",
-      "title": "Verdant",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "green",
-        "grain",
-        "nature"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_espresso",
-      "title": "Espresso",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "brown",
-        "coffee",
-        "warm",
-        "dark"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_mocha",
-      "title": "Mocha",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "brown",
-        "mocha",
-        "warm",
-        "neutral",
         "earth"
       ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_slate_blue",
-      "title": "Slate Blue",
+      "id": "mesh_tropic",
+      "title": "Tropic",
       "categories": [
-        "solid"
+        "mesh"
       ],
       "keywords": [
-        "blue",
-        "grey",
-        "gray",
-        "muted"
+        "teal",
+        "tropical",
+        "vivid"
       ],
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_deep_plum",
-      "title": "Deep Plum",
+      "id": "mesh_cherry_cola",
+      "title": "Cherry Cola",
       "categories": [
-        "solid"
+        "mesh"
       ],
       "keywords": [
-        "purple",
-        "plum",
-        "dark",
-        "rich"
+        "cherry",
+        "wine",
+        "dark"
       ],
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "solid_blush",
-      "title": "Blush",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "pink",
-        "light",
-        "soft",
-        "pastel"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_olive",
-      "title": "Olive",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "green",
-        "olive",
-        "earth",
-        "muted"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_steel",
-      "title": "Steel",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "grey",
-        "gray",
-        "neutral",
-        "mid"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "solid_cream",
-      "title": "Cream",
-      "categories": [
-        "solid"
-      ],
-      "keywords": [
-        "white",
-        "cream",
-        "light",
-        "warm"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_peach_sunset",
-      "title": "Peach Sunset",
+      "id": "grad_red_dusk",
+      "title": "Red Dusk",
       "categories": [
         "gradient"
       ],
       "keywords": [
-        "light",
-        "peach",
-        "orange",
-        "sunset",
-        "warm"
+        "red",
+        "black",
+        "dark"
       ],
       "topPick": true,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_midnight_sapphire",
-      "title": "Midnight Sapphire",
+      "id": "grad_deep_space",
+      "title": "Deep Blue",
       "categories": [
         "gradient"
       ],
       "keywords": [
-        "dark",
         "blue",
         "navy",
-        "midnight",
-        "deep"
+        "dark"
       ],
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_lavender_haze",
-      "title": "Lavender Haze",
+      "id": "grad_peachy_keen",
+      "title": "Peachy",
       "categories": [
         "gradient"
       ],
       "keywords": [
+        "peach",
         "light",
-        "purple",
-        "lavender",
-        "pastel",
-        "soft"
-      ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_mint_cream",
-      "title": "Mint Cream",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "green",
-        "mint",
-        "fresh",
-        "pastel"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_coral_blush",
-      "title": "Coral Blush",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "pink",
-        "coral",
-        "soft",
-        "pastel"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_sunset_gold",
-      "title": "Sunset Gold",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "gold",
-        "orange",
-        "sunset",
         "warm"
       ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_rose_gold",
-      "title": "Rose Gold",
+      "id": "grad_mono",
+      "title": "Mono",
       "categories": [
         "gradient"
       ],
       "keywords": [
-        "light",
-        "rose gold",
-        "pink",
-        "neutral",
-        "premium"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_arctic",
-      "title": "Arctic",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "light",
-        "blue",
-        "ice",
-        "cool",
-        "sky"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_cyber_lime",
-      "title": "Cyber Lime",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "green",
-        "lime",
-        "neon",
-        "bright"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_ocean_depth",
-      "title": "Ocean Depth",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "cyan",
-        "blue",
-        "ocean",
-        "deep"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_mocha_mousse",
-      "title": "Mocha Mousse",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "brown",
-        "mocha",
-        "earth",
-        "warm",
+        "grey",
+        "monochrome",
         "neutral"
       ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "gradient_graphite_steel",
-      "title": "Graphite Steel",
+      "id": "grad_violet_hour",
+      "title": "Violet Hour",
       "categories": [
         "gradient"
       ],
       "keywords": [
-        "light",
-        "grey",
-        "gray",
-        "steel",
-        "neutral",
-        "mono"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_dusk_drift",
-      "title": "Dusk Drift",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "pink",
-        "magenta",
-        "dusk",
-        "diagonal"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "gradient_copper_dawn",
-      "title": "Copper Dawn",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "dark",
-        "copper",
-        "bronze",
-        "warm",
-        "diagonal"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_aurora",
-      "title": "Aurora",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "aurora",
-        "teal",
         "purple",
-        "green",
-        "grain"
-      ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_sunset_drift",
-      "title": "Sunset Drift",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "sunset",
         "pink",
-        "orange",
-        "warm",
-        "grain"
+        "evening"
       ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "blur_cotton_candy",
-      "title": "Cotton Candy",
+      "id": "grad_sea_glass",
+      "title": "Sea Glass",
       "categories": [
-        "blur"
+        "gradient"
       ],
       "keywords": [
-        "light",
-        "pastel",
-        "pink",
-        "blue",
-        "soft",
-        "grain"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_mocha_swirl",
-      "title": "Mocha Swirl",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "brown",
-        "mocha",
-        "earth",
-        "warm",
-        "grain"
-      ],
-      "topPick": true,
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_obsidian",
-      "title": "Obsidian",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "grey",
-        "gray",
-        "black",
-        "subtle",
-        "mono",
-        "grain"
-      ],
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "blur_coral_reef",
-      "title": "Coral Reef",
-      "categories": [
-        "blur"
-      ],
-      "keywords": [
-        "dark",
-        "coral",
         "teal",
+        "mint",
+        "light"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_citrus",
+      "title": "Citrus",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "yellow",
+        "orange",
+        "bright"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_blackout",
+      "title": "Blackout",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "black",
+        "grey",
+        "amoled"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "aurora_borealis",
+      "title": "Borealis",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "northern lights",
+        "green",
+        "night"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "aurora_violet",
+      "title": "Violet Veil",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "purple",
         "pink",
-        "grain"
+        "night"
       ],
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "blur_peach_glow",
-      "title": "Peach Glow",
+      "id": "aurora_crimson",
+      "title": "Crimson Sky",
       "categories": [
-        "blur"
+        "aurora"
       ],
       "keywords": [
-        "light",
-        "peach",
-        "warm",
-        "soft",
-        "pastel",
-        "grain"
+        "red",
+        "aurora",
+        "dark"
       ],
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
     },
     {
-      "id": "blur_royal",
-      "title": "Royal",
+      "id": "aurora_arctic",
+      "title": "Arctic Night",
       "categories": [
-        "blur"
+        "aurora"
       ],
       "keywords": [
-        "dark",
         "blue",
-        "indigo",
-        "royal",
-        "premium",
-        "grain"
+        "cyan",
+        "cold"
       ],
-      "addedAt": "2026-09-23"
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "aurora_dawn",
+      "title": "Polar Dawn",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "green",
+        "gold",
+        "dawn"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_chrome_moon",
+      "title": "Chrome Moon",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "chrome",
+        "sphere",
+        "metal",
+        "black"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_red_on_red",
+      "title": "Red on Red",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "red",
+        "sphere",
+        "monochrome"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_trio",
+      "title": "Trio",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "spheres",
+        "pastel",
+        "playful"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_black_pearl",
+      "title": "Black Pearl",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "black",
+        "glossy",
+        "minimal"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_stack",
+      "title": "Stack",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "stack",
+        "balance",
+        "sculpture"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_clay_sun",
+      "title": "Clay Sun",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "clay",
+        "terracotta",
+        "warm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_gold_drop",
+      "title": "Gold Drop",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "gold",
+        "luxury",
+        "sphere"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_ocean_pair",
+      "title": "Pair",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "blue",
+        "two",
+        "calm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_red_sun",
+      "title": "Red Sun",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "sun",
+        "red",
+        "halftone"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_brand_x",
+      "title": "Dot X",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "x",
+        "logo",
+        "brand",
+        "dotx"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_fade_white",
+      "title": "Dot Fade",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "fade",
+        "white",
+        "minimal"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_wave",
+      "title": "Dot Wave",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "wave",
+        "red",
+        "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_noise",
+      "title": "Static",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "noise",
+        "texture",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "dots_rings",
+      "title": "Ripple",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "rings",
+        "ripple",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_topo_black",
+      "title": "Contour",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "topographic",
+        "map",
+        "black"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_topo_bone",
+      "title": "Survey",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "topographic",
+        "map",
+        "light"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_topo_red",
+      "title": "Terrain",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "topographic",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_orbit",
+      "title": "Orbit",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "circles",
+        "orbit",
+        "rings"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_dune",
+      "title": "Dune",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "sand",
+        "dune",
+        "warm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "lines_midnight",
+      "title": "Isobar",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "blue",
+        "map",
+        "night"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_bauhaus_sun",
+      "title": "Bauhaus Sun",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "bauhaus",
+        "circle",
+        "red"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_red_monolith",
+      "title": "Monolith",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "minimal",
+        "red",
+        "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_quarter",
+      "title": "Quarters",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "shapes",
+        "bauhaus",
+        "pattern"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_rings",
+      "title": "Rings",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "rings",
+        "circles",
+        "minimal"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_split",
+      "title": "Split",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "split",
+        "two tone",
+        "red",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_stairs",
+      "title": "Steps",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "steps",
+        "blocks",
+        "progress"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "space_red_giant",
+      "title": "Red Giant",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "planet",
+        "red",
+        "space"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "space_ice_world",
+      "title": "Ice World",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "planet",
+        "blue",
+        "cold"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "space_gas_giant",
+      "title": "Gas Giant",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "jupiter",
+        "planet",
+        "bands"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "space_violet_moon",
+      "title": "Violet Moon",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "moon",
+        "purple",
+        "night"
+      ],
+      "addedAt": "2026-10-08"
     }
   ]
 }

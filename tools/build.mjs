@@ -15,6 +15,7 @@ import sharp from "sharp";
 import { readFile, writeFile, mkdir, stat, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { imagePath } from "./layout.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MASTERS = path.join(ROOT, "masters");
@@ -75,9 +76,8 @@ async function main() {
 
     const paths = {};
     for (const tier of TIERS) {
-      const rel = `${tier.name}/${entry.id}.webp`;
-      const dest = path.join(OUT, rel);
-      paths[tier.name] = rel;
+      const dest = path.join(OUT, tier.name, `${entry.id}.webp`);
+      paths[tier.name] = imagePath(entry.pack, tier.name, entry.id);
       if (onlyIds.length && !onlyIds.includes(entry.id) && (await exists(dest))) continue;
 
       const quality = tier.name === "thumb" ? tier.quality : tier.quality + boost;
@@ -99,7 +99,7 @@ async function main() {
       full: paths.full,
       width: MASTER.width,
       height: MASTER.height,
-      bytes: (await stat(path.join(OUT, paths.full))).size,
+      bytes: (await stat(path.join(OUT, "full", `${entry.id}.webp`))).size,
       dominant: colors.dominant,
       accent: entry.accent ?? colors.accent,
       topPick: entry.topPick === true,
@@ -125,7 +125,7 @@ async function main() {
     `\ncatalog.json: ${wallpapers.length} wallpapers, ${catalog.categories.length} categories, v${catalog.version}`,
   );
   console.log(`cdnBase: ${catalog.cdnBase}`);
-  console.log("Next: commit, `git tag v<version> && git push --tags`, then bump cdnBase to that tag.");
+  console.log("Next: npm run packs, npm run validate, commit, npm run packs -- --tag, then push main with the new tags.");
 }
 
 async function encode(buffer, dest, tier, quality) {

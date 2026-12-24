@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "build": "node tools/build.mjs",
+    "packs": "node tools/packs.mjs",
     "validate": "node tools/validate.mjs"
   },
   "engines": {

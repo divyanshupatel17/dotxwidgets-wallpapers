@@ -910,7 +910,7 @@ def mixed(recipes: list[Recipe]) -> list[Recipe]:
 
 
 def write_source() -> None:
-    """Rewrites catalog.source.json from RECIPES; addedAt survives for ids already published."""
+    """Rewrites catalog.source.json from RECIPES; addedAt and pack survive for ids already published."""
     path = ROOT / "catalog.source.json"
     source = json.loads(path.read_text(encoding="utf-8"))
     existing = {w["id"]: w for w in source.get("wallpapers", [])}
@@ -918,7 +918,8 @@ def write_source() -> None:
     source["wallpapers"] = [
         {"id": r.id, "title": r.title, "categories": r.categories, "keywords": r.keywords,
          **({"topPick": True} if r.top_pick else {}),
-         "addedAt": existing.get(r.id, {}).get("addedAt", TODAY)}
+         "addedAt": existing.get(r.id, {}).get("addedAt", TODAY),
+         **({"pack": existing[r.id]["pack"]} if existing.get(r.id, {}).get("pack") else {})}
         for r in mixed(RECIPES)
     ]
     path.write_text(json.dumps(source, indent=2) + "\n", encoding="utf-8")

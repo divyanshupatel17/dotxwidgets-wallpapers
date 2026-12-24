@@ -10,7 +10,7 @@ Adding a wallpaper is a push and a tag here. It never needs an app release.
 
 ## Contents
 
-Current manifest: **version 5**, tag **`v5`**, 167 wallpapers across 23 categories. Some wallpapers sit in two categories (dot type is in Motivation and Dot Matrix), so the column sums to more than the total.
+Current manifest: **version 6**, tag **`v6`**, 167 wallpapers across 23 categories. Some wallpapers sit in two categories (dot type is in Motivation and Dot Matrix), so the column sums to more than the total.
 
 | Category | Id | Wallpapers | Added in | Last changed |
 |---|---|---:|---|---|
@@ -49,6 +49,7 @@ history there is.
 
 | Tag | Date | Manifest version | What changed |
 |---|---|---:|---|
+| `v6` | 2026-12-24 | 6 | Images now come from four small `pack-NN` tags. No content change: jsDelivr refuses files at random from any tag over 50 MB, and `v4` and `v5` were both over. |
 | `v5` | 2026-12-24 | 5 | +76 illustrated wallpapers in 12 new categories (Horizons, Dot Art, City Nights, Zen, Botanical, Cozy, Paper Cut, Retro, Pixel, Courts, Blueprint, Festive). The `v4` set is unchanged; the All grid now mixes categories. |
 | `v4` | 2026-10-08 | 4 | Full redesign: 91 new wallpapers in 11 categories (Motivation, AMOLED, Liquid, 3D, Dot Matrix, Mesh, Aurora, Space, Lines, Geometric, Gradient); the v1 to v3 set is retired. |
 | `v3` | 2026-09-24 | 3 | Repo renamed `dotx-wallpapers` → `dotxwidgets-wallpapers`; `cdnBase` re-pointed. No content change. |
@@ -59,13 +60,19 @@ history there is.
 
 ```
 manifest  https://raw.githubusercontent.com/divyanshupatel17/dotxwidgets-wallpapers/main/catalog.json
-images    https://cdn.jsdelivr.net/gh/divyanshupatel17/dotxwidgets-wallpapers@v5/wallpapers/...
+images    https://cdn.jsdelivr.net/gh/divyanshupatel17/dotxwidgets-wallpapers@pack-01/wallpapers/...
 ```
 
 The manifest comes from `raw.githubusercontent.com` so a change propagates in ~5 minutes. Image
-URLs are **tag-pinned** (`@v5`), which makes them immutable, so jsDelivr caches them for a year and
-a device never re-downloads a wallpaper it already has. The app never hardcodes the image base — it
-reads `cdnBase` out of the manifest, so re-pointing the whole catalog is a one-line change here.
+URLs are **tag-pinned**, which makes them immutable, so jsDelivr caches them for a year and a device
+never re-downloads a wallpaper it already has. The app never hardcodes the image base: it joins
+`cdnBase` and the path from the manifest, so re-pointing the catalog is a change here, not an app
+release.
+
+**Images live in packs.** jsDelivr refuses files at random from a tag over 50 MB, so every wallpaper
+belongs to a `pack-NN` tag that holds only its images, 25 MB at most. A published pack never changes;
+new wallpapers go into new packs. `tools/packs.mjs` does both halves, and `npm run validate` fails if
+a pack grows too big.
 
 Never `@main` for images: a branch URL is mutable *and* cached ~12 h, which is the worst of both.
 
@@ -84,6 +91,8 @@ tools/scenes.py         recipes for Horizons, City Nights, Zen, Botanical, Cozy,
 tools/graphic.py        recipes for Dot Art, Paper Cut, Courts, Retro, Blueprint, Pixel
 tools/fonts/            OFL display fonts the Motivation wallpapers are set in (licences alongside)
 tools/build.mjs         masters + catalog.source.json -> tiers + catalog.json
+tools/packs.mjs         puts new wallpapers in a pack and creates the pack tags
+tools/layout.mjs        CDN address, tiers and pack size, shared by the three tools
 tools/validate.mjs      strict manifest check, also runs in CI on every push
 ```
 
@@ -107,16 +116,20 @@ npm install                 # once
 #      "topPick": true,                      optional
 #      "addedAt": "2026-09-24"
 #    }
+# 3. raise "version" in catalog.source.json
 npm run build               # encodes all three tiers, rewrites catalog.json
+npm run packs               # gives the new wallpapers a pack
 npm run validate            # same checks CI runs
 ```
 
-Then bump `version` in `catalog.source.json`, set `cdnBase` to the matching `@vN`, rebuild, update
-the two tables above, and:
+Update the two tables above, then publish. The images go up first, so the manifest never names one
+that is not there yet:
 
 ```bash
 git add -A && git commit -m "content: add 12 wallpapers"
-git tag v5 && git push && git push --tags
+npm run packs -- --tag      # creates the new pack tags from the commit
+git push origin pack-05     # each new pack, then open one image in a browser
+git tag -a v7 -m "v7 - 12 wallpapers" && git push --atomic origin main v7
 ```
 
 Devices pick up the new manifest within ~6 hours of the next app open.

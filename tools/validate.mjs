@@ -12,6 +12,7 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { CDN_BASE, PACK_MAX_BYTES, TIERS, imagePath } from "./layout.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SUPPORTED_SCHEMA = 1;
@@ -33,14 +34,7 @@ if (catalog.schema !== SUPPORTED_SCHEMA) fail(`schema is ${catalog.schema}, expe
 if (!Number.isInteger(catalog.version) || catalog.version < 1) fail("version must be a positive integer");
 if (!DATE.test(catalog.updatedAt ?? "")) fail("updatedAt must be YYYY-MM-DD");
 
-// The image base must be tag-pinned. An @main or @latest base is mutable, so jsDelivr caches it for
-// ~12 h and devices can end up on a stale mix of catalog and images.
-if (!/^https:\/\/cdn\.jsdelivr\.net\/gh\/[^/]+\/[^/@]+@v\d+\/.*\/$/.test(catalog.cdnBase ?? "")) {
-  fail(`cdnBase must be a tag-pinned jsDelivr URL ending in "/", got: ${catalog.cdnBase}`);
-}
-if (!catalog.cdnBase?.includes(`@v${catalog.version}/`)) {
-  warn(`cdnBase tag does not match version ${catalog.version} — tag v${catalog.version} before publishing`);
-}
+if (catalog.cdnBase !== CDN_BASE) fail(`cdnBase must be ${CDN_BASE}, got: ${catalog.cdnBase}`);
 
 const categoryIds = new Set();
 const orders = new Set();
@@ -62,6 +56,7 @@ for (const reserved of ["all", "top_picks"]) {
 const ids = new Set();
 const used = new Set();
 let topPicks = 0;
+const packBytes = new Map();
 
 for (const w of catalog.wallpapers ?? []) {
   const at = (msg) => fail(`${w.id ?? "<no id>"}: ${msg}`);
@@ -76,11 +71,15 @@ for (const w of catalog.wallpapers ?? []) {
     used.add(c);
   }
 
-  for (const tier of ["thumb", "preview", "full"]) {
-    const rel = w[tier];
-    if (rel !== `${tier}/${w.id}.webp`) at(`${tier} path should be "${tier}/${w.id}.webp", got "${rel}"`);
-    const abs = path.join(ROOT, "wallpapers", rel ?? "");
-    const size = await stat(abs).then((s) => s.size, () => null);
+  // Tag-pinned: an @main or @latest path is mutable, so jsDelivr caches it for ~12 h and devices
+  // can end up on a stale mix of catalog and images.
+  const pack = w.thumb?.match(/@(pack-\d{2,})\//)?.[1];
+  if (!pack) at("has no pack, run `npm run packs`");
+  for (const tier of TIERS) {
+    if (w[tier] !== imagePath(pack, tier, w.id)) at(`${tier} path should be "${imagePath(pack, tier, w.id)}", got "${w[tier]}"`);
+    const rel = `${tier}/${w.id}.webp`;
+    const size = await stat(path.join(ROOT, "wallpapers", rel)).then((s) => s.size, () => null);
+    packBytes.set(pack, (packBytes.get(pack) ?? 0) + (size ?? 0));
     if (size === null) at(`${tier} file is missing: wallpapers/${rel}`);
     else if (size === 0) at(`${tier} file is empty`);
     else if (tier === "full" && size > FULL_MAX_BYTES) {
@@ -94,6 +93,10 @@ for (const w of catalog.wallpapers ?? []) {
   if (!HEX.test(w.accent ?? "")) at(`accent must be #RRGGBB uppercase, got "${w.accent}"`);
   if (!DATE.test(w.addedAt ?? "")) at("addedAt must be YYYY-MM-DD");
   if (w.topPick === true) topPicks += 1;
+}
+
+for (const [pack, bytes] of packBytes) {
+  if (bytes > PACK_MAX_BYTES) fail(`${pack} is ${(bytes / 1024 / 1024).toFixed(1)} MB, over the ${PACK_MAX_BYTES / 1024 / 1024} MB a pack may hold`);
 }
 
 // An empty category is intentional: the app renders its chip with a COMING SOON panel, which is

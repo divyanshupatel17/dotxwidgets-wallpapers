@@ -5,6 +5,7 @@ entries in catalog.source.json. Run `npm run build` afterwards to encode the web
     pip install -r tools/requirements.txt
     python tools/generate.py              # everything
     python tools/generate.py fluid        # one category, or a list of ids
+    python tools/generate.py --catalog    # only rewrite catalog.source.json, render nothing
 
 Every wallpaper is a RECIPE below, seeded from its id: a given id always produces the same
 pixels, so re-running never silently changes a wallpaper someone already applied.
@@ -20,6 +21,7 @@ What keeps generated art from looking generated:
 
 from __future__ import annotations
 
+import importlib
 import json
 import sys
 import zlib
@@ -816,34 +818,57 @@ RECIPES: list[Recipe] = [
 ]
 
 CATEGORIES = [
-    {"id": "motivation", "label": "Motivation", "order": 1,
+    {"id": "motivation", "label": "Motivation",
      "keywords": ["quote", "quotes", "text", "words", "inspiration", "typography", "mindset"]},
-    {"id": "amoled", "label": "AMOLED", "order": 2,
+    {"id": "amoled", "label": "AMOLED",
      "keywords": ["black", "oled", "dark", "battery", "minimal", "pure black"]},
-    {"id": "fluid", "label": "Liquid", "order": 3,
+    {"id": "fluid", "label": "Liquid",
      "keywords": ["fluid", "silk", "liquid", "flow", "satin", "abstract"]},
-    {"id": "3d", "label": "3D", "order": 4,
+    {"id": "3d", "label": "3D",
      "keywords": ["3d", "sphere", "orb", "render", "object", "chrome"]},
-    {"id": "dot_matrix", "label": "Dot Matrix", "order": 5,
+    {"id": "dot_matrix", "label": "Dot Matrix",
      "keywords": ["dots", "grid", "matrix", "halftone", "led", "pattern"]},
-    {"id": "mesh", "label": "Mesh", "order": 6,
+    {"id": "mesh", "label": "Mesh",
      "keywords": ["mesh", "blend", "soft", "colourful", "colorful", "pastel"]},
-    {"id": "aurora", "label": "Aurora", "order": 7,
+    {"id": "aurora", "label": "Aurora",
      "keywords": ["aurora", "northern lights", "sky", "night", "glow"]},
-    {"id": "space", "label": "Space", "order": 8,
+    {"id": "space", "label": "Space",
      "keywords": ["space", "planet", "stars", "galaxy", "cosmos"]},
-    {"id": "lines", "label": "Lines", "order": 9,
+    {"id": "lines", "label": "Lines",
      "keywords": ["lines", "topographic", "contour", "map", "pattern"]},
-    {"id": "geometric", "label": "Geometric", "order": 10,
+    {"id": "geometric", "label": "Geometric",
      "keywords": ["geometric", "shapes", "bauhaus", "circles", "art"]},
-    {"id": "gradient", "label": "Gradient", "order": 11,
+    {"id": "gradient", "label": "Gradient",
      "keywords": ["gradient", "fade", "blend", "colour", "color", "smooth"]},
 ]
 
 
 # --------------------------------------------------------------------------------------------
 
+# Chip order in the app. Packs (scenes.py, graphic.py) only name their categories.
+ORDER = ["horizons", "dot_art", "city", "motivation", "amoled", "zen", "botanical", "cozy", "paper", "3d",
+         "retro", "space", "pixel", "fluid", "sport", "dot_matrix", "tech", "aurora", "mesh", "festive",
+         "lines", "geometric", "gradient"]
+
+
+def load_packs() -> None:
+    """The illustrated sets live in their own modules, which import their helpers from this one."""
+    for name in ("scenes", "graphic"):
+        pack = importlib.import_module(name)
+        clash = STYLES.keys() & pack.STYLES.keys()
+        assert not clash, f"{name}: style names already taken {clash}"
+        STYLES.update(pack.STYLES)
+        CATEGORIES.extend(pack.CATEGORIES)
+        RECIPES.extend(pack.RECIPES)
+    CATEGORIES[:] = [{"id": c["id"], "label": c["label"], "order": ORDER.index(c["id"]) + 1, "keywords": c["keywords"]}
+                     for c in sorted(CATEGORIES, key=lambda c: ORDER.index(c["id"]))]
+
+
 def main() -> int:
+    load_packs()
+    if sys.argv[1:] == ["--catalog"]:
+        write_source()
+        return 0
     wanted = set(sys.argv[1:])
     selected = [r for r in RECIPES if not wanted or r.id in wanted or wanted & set(r.categories)]
     if not selected:
@@ -873,6 +898,17 @@ def main() -> int:
     return 0
 
 
+def mixed(recipes: list[Recipe]) -> list[Recipe]:
+    """One from each category in turn, so the app's All grid never shows a block of one style."""
+    seen: dict[str, int] = {}
+    keys = {}
+    for r in recipes:
+        main_category = r.categories[0]
+        keys[r.id] = (seen.setdefault(main_category, 0), ORDER.index(main_category))
+        seen[main_category] += 1
+    return sorted(recipes, key=lambda r: keys[r.id])
+
+
 def write_source() -> None:
     """Rewrites catalog.source.json from RECIPES; addedAt survives for ids already published."""
     path = ROOT / "catalog.source.json"
@@ -883,7 +919,7 @@ def write_source() -> None:
         {"id": r.id, "title": r.title, "categories": r.categories, "keywords": r.keywords,
          **({"topPick": True} if r.top_pick else {}),
          "addedAt": existing.get(r.id, {}).get("addedAt", TODAY)}
-        for r in RECIPES
+        for r in mixed(RECIPES)
     ]
     path.write_text(json.dumps(source, indent=2) + "\n", encoding="utf-8")
 

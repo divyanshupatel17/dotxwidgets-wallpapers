@@ -1,13 +1,54 @@
 {
   "_comment": "Authored input. Edit this, then run `npm run build` to regenerate catalog.json. Never hand-edit catalog.json: the build overwrites it. Ids are permanent and never reused; a re-cut wallpaper gets a new id.",
   "schema": 1,
-  "version": 4,
-  "cdnBase": "https://cdn.jsdelivr.net/gh/divyanshupatel17/dotxwidgets-wallpapers@v4/wallpapers/",
+  "version": 5,
+  "cdnBase": "https://cdn.jsdelivr.net/gh/divyanshupatel17/dotxwidgets-wallpapers@v5/wallpapers/",
   "categories": [
+    {
+      "id": "horizons",
+      "label": "Horizons",
+      "order": 1,
+      "keywords": [
+        "landscape",
+        "nature",
+        "mountains",
+        "sea",
+        "desert",
+        "sky",
+        "scenery"
+      ]
+    },
+    {
+      "id": "dot_art",
+      "label": "Dot Art",
+      "order": 2,
+      "keywords": [
+        "dots",
+        "halftone",
+        "picture",
+        "stipple",
+        "portrait",
+        "monochrome"
+      ]
+    },
+    {
+      "id": "city",
+      "label": "City Nights",
+      "order": 3,
+      "keywords": [
+        "city",
+        "urban",
+        "skyline",
+        "night",
+        "windows",
+        "rain",
+        "street"
+      ]
+    },
     {
       "id": "motivation",
       "label": "Motivation",
-      "order": 1,
+      "order": 4,
       "keywords": [
         "quote",
         "quotes",
@@ -21,7 +62,7 @@
     {
       "id": "amoled",
       "label": "AMOLED",
-      "order": 2,
+      "order": 5,
       "keywords": [
         "black",
         "oled",
@@ -32,22 +73,64 @@
       ]
     },
     {
-      "id": "fluid",
-      "label": "Liquid",
-      "order": 3,
+      "id": "zen",
+      "label": "Zen",
+      "order": 6,
       "keywords": [
-        "fluid",
-        "silk",
-        "liquid",
-        "flow",
-        "satin",
-        "abstract"
+        "zen",
+        "japanese",
+        "calm",
+        "ink",
+        "minimal",
+        "meditation",
+        "peace"
+      ]
+    },
+    {
+      "id": "botanical",
+      "label": "Botanical",
+      "order": 7,
+      "keywords": [
+        "plants",
+        "leaves",
+        "flowers",
+        "nature",
+        "garden",
+        "floral"
+      ]
+    },
+    {
+      "id": "cozy",
+      "label": "Cozy",
+      "order": 8,
+      "keywords": [
+        "cozy",
+        "cosy",
+        "cute",
+        "warm",
+        "home",
+        "illustration",
+        "comfort"
+      ]
+    },
+    {
+      "id": "paper",
+      "label": "Paper Cut",
+      "order": 9,
+      "keywords": [
+        "paper",
+        "papercut",
+        "layers",
+        "craft",
+        "origami",
+        "shadow",
+        "collage"
       ]
     },
     {
       "id": "3d",
       "label": "3D",
-      "order": 4,
+      "order": 10,
       "keywords": [
         "3d",
         "sphere",
@@ -58,9 +141,75 @@
       ]
     },
     {
+      "id": "retro",
+      "label": "Retro",
+      "order": 11,
+      "keywords": [
+        "retro",
+        "vintage",
+        "70s",
+        "80s",
+        "analog",
+        "old school",
+        "nostalgia"
+      ]
+    },
+    {
+      "id": "space",
+      "label": "Space",
+      "order": 12,
+      "keywords": [
+        "space",
+        "planet",
+        "stars",
+        "galaxy",
+        "cosmos"
+      ]
+    },
+    {
+      "id": "pixel",
+      "label": "Pixel",
+      "order": 13,
+      "keywords": [
+        "pixel art",
+        "8 bit",
+        "16 bit",
+        "retro game",
+        "pixels",
+        "scene"
+      ]
+    },
+    {
+      "id": "fluid",
+      "label": "Liquid",
+      "order": 14,
+      "keywords": [
+        "fluid",
+        "silk",
+        "liquid",
+        "flow",
+        "satin",
+        "abstract"
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Courts",
+      "order": 15,
+      "keywords": [
+        "sport",
+        "sports",
+        "court",
+        "pitch",
+        "field",
+        "game",
+        "top view"
+      ]
+    },
+    {
       "id": "dot_matrix",
       "label": "Dot Matrix",
-      "order": 5,
+      "order": 16,
       "keywords": [
         "dots",
         "grid",
@@ -71,9 +220,35 @@
       ]
     },
     {
+      "id": "tech",
+      "label": "Blueprint",
+      "order": 17,
+      "keywords": [
+        "blueprint",
+        "technical",
+        "engineering",
+        "schematic",
+        "drawing",
+        "tech",
+        "diagram"
+      ]
+    },
+    {
+      "id": "aurora",
+      "label": "Aurora",
+      "order": 18,
+      "keywords": [
+        "aurora",
+        "northern lights",
+        "sky",
+        "night",
+        "glow"
+      ]
+    },
+    {
       "id": "mesh",
       "label": "Mesh",
-      "order": 6,
+      "order": 19,
       "keywords": [
         "mesh",
         "blend",
@@ -84,33 +259,23 @@
       ]
     },
     {
-      "id": "aurora",
-      "label": "Aurora",
-      "order": 7,
+      "id": "festive",
+      "label": "Festive",
+      "order": 20,
       "keywords": [
-        "aurora",
-        "northern lights",
-        "sky",
-        "night",
-        "glow"
-      ]
-    },
-    {
-      "id": "space",
-      "label": "Space",
-      "order": 8,
-      "keywords": [
-        "space",
-        "planet",
-        "stars",
-        "galaxy",
-        "cosmos"
+        "festival",
+        "holiday",
+        "diwali",
+        "christmas",
+        "new year",
+        "eid",
+        "celebration"
       ]
     },
     {
       "id": "lines",
       "label": "Lines",
-      "order": 9,
+      "order": 21,
       "keywords": [
         "lines",
         "topographic",
@@ -122,7 +287,7 @@
     {
       "id": "geometric",
       "label": "Geometric",
-      "order": 10,
+      "order": 22,
       "keywords": [
         "geometric",
         "shapes",
@@ -134,7 +299,7 @@
     {
       "id": "gradient",
       "label": "Gradient",
-      "order": 11,
+      "order": 23,
       "keywords": [
         "gradient",
         "fade",
@@ -146,6 +311,50 @@
     }
   ],
   "wallpapers": [
+    {
+      "id": "horizons_blue_ridges",
+      "title": "Blue Ridges",
+      "categories": [
+        "horizons"
+      ],
+      "keywords": [
+        "mountains",
+        "mist",
+        "sunrise",
+        "forest",
+        "blue"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dotart_moon",
+      "title": "Landing Site",
+      "categories": [
+        "dot_art"
+      ],
+      "keywords": [
+        "moon",
+        "craters",
+        "space",
+        "night"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "city_blue_hour",
+      "title": "Blue Hour",
+      "categories": [
+        "city"
+      ],
+      "keywords": [
+        "skyline",
+        "buildings",
+        "water",
+        "evening",
+        "blue"
+      ],
+      "addedAt": "2026-12-24"
+    },
     {
       "id": "mot_discipline_black",
       "title": "Discipline",
@@ -159,6 +368,329 @@
       ],
       "topPick": true,
       "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_eclipse",
+      "title": "Eclipse",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "eclipse",
+        "ring",
+        "red",
+        "black"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "zen_enso",
+      "title": "Enso",
+      "categories": [
+        "zen"
+      ],
+      "keywords": [
+        "enso",
+        "circle",
+        "ink",
+        "brush",
+        "white"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "botanical_monstera",
+      "title": "Monstera",
+      "categories": [
+        "botanical"
+      ],
+      "keywords": [
+        "monstera",
+        "leaves",
+        "tropical",
+        "paper",
+        "green"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "cozy_cat_nap",
+      "title": "Cat Nap",
+      "categories": [
+        "cozy"
+      ],
+      "keywords": [
+        "cat",
+        "sleeping",
+        "ginger",
+        "cute",
+        "home"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "paper_boat",
+      "title": "Paper Boat",
+      "categories": [
+        "paper"
+      ],
+      "keywords": [
+        "boat",
+        "waves",
+        "sea",
+        "origami"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "orb_chrome_moon",
+      "title": "Chrome Moon",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "chrome",
+        "sphere",
+        "metal",
+        "black"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "retro_sun_stripes",
+      "title": "Sunny Side",
+      "categories": [
+        "retro"
+      ],
+      "keywords": [
+        "70s",
+        "stripes",
+        "orange",
+        "warm"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "space_red_giant",
+      "title": "Red Giant",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "planet",
+        "red",
+        "space"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "pixel_night_city",
+      "title": "Night City",
+      "categories": [
+        "pixel"
+      ],
+      "keywords": [
+        "city",
+        "skyline",
+        "night",
+        "moon"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "fluid_crimson_silk",
+      "title": "Crimson Silk",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "silk",
+        "red",
+        "liquid",
+        "dark"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "sport_basketball",
+      "title": "The Key",
+      "categories": [
+        "sport"
+      ],
+      "keywords": [
+        "basketball",
+        "hoop",
+        "wood",
+        "court"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dots_red_sun",
+      "title": "Red Sun",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "sun",
+        "red",
+        "halftone"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "tech_lens",
+      "title": "Double Gauss",
+      "categories": [
+        "tech"
+      ],
+      "keywords": [
+        "lens",
+        "camera",
+        "optics",
+        "photography",
+        "blue"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "aurora_borealis",
+      "title": "Borealis",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "northern lights",
+        "green",
+        "night"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_sunset_bloom",
+      "title": "Sunset Bloom",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "sunset",
+        "warm",
+        "orange",
+        "pink"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "festive_diyas",
+      "title": "Diyas",
+      "categories": [
+        "festive"
+      ],
+      "keywords": [
+        "diwali",
+        "diya",
+        "deepavali",
+        "lamp",
+        "lights"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "lines_topo_black",
+      "title": "Contour",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "topographic",
+        "map",
+        "black"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_bauhaus_sun",
+      "title": "Bauhaus Sun",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "bauhaus",
+        "circle",
+        "red"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_red_dusk",
+      "title": "Red Dusk",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "red",
+        "black",
+        "dark"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "horizons_dune_walker",
+      "title": "Dune Walker",
+      "categories": [
+        "horizons"
+      ],
+      "keywords": [
+        "desert",
+        "sand",
+        "dusk",
+        "moon",
+        "travel"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dotart_cat",
+      "title": "Night Cat",
+      "categories": [
+        "dot_art"
+      ],
+      "keywords": [
+        "cat",
+        "eyes",
+        "pet",
+        "black"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "city_red_umbrella",
+      "title": "Red Umbrella",
+      "categories": [
+        "city"
+      ],
+      "keywords": [
+        "rain",
+        "street",
+        "umbrella",
+        "reflection",
+        "night"
+      ],
+      "addedAt": "2026-12-24"
     },
     {
       "id": "mot_do_it_anyway_red",
@@ -175,6 +707,318 @@
       "addedAt": "2026-10-08"
     },
     {
+      "id": "amoled_eclipse_ice",
+      "title": "Ice Eclipse",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "eclipse",
+        "blue",
+        "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "zen_seigaiha",
+      "title": "Seigaiha",
+      "categories": [
+        "zen"
+      ],
+      "keywords": [
+        "waves",
+        "japanese",
+        "pattern",
+        "red sun",
+        "indigo"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "botanical_ginkgo",
+      "title": "Ginkgo Fall",
+      "categories": [
+        "botanical"
+      ],
+      "keywords": [
+        "ginkgo",
+        "autumn",
+        "leaves",
+        "yellow",
+        "gold"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "cozy_warm_mug",
+      "title": "Warm Mug",
+      "categories": [
+        "cozy"
+      ],
+      "keywords": [
+        "coffee",
+        "tea",
+        "mug",
+        "books",
+        "brown"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "paper_hills",
+      "title": "Red Roof",
+      "categories": [
+        "paper"
+      ],
+      "keywords": [
+        "hills",
+        "house",
+        "trees",
+        "green"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "orb_red_on_red",
+      "title": "Red on Red",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "red",
+        "sphere",
+        "monochrome"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "retro_cassette",
+      "title": "Mixtape",
+      "categories": [
+        "retro"
+      ],
+      "keywords": [
+        "cassette",
+        "tape",
+        "music",
+        "80s"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "space_ice_world",
+      "title": "Ice World",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "planet",
+        "blue",
+        "cold"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "pixel_island",
+      "title": "Small Island",
+      "categories": [
+        "pixel"
+      ],
+      "keywords": [
+        "island",
+        "sea",
+        "palm",
+        "beach",
+        "summer"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "fluid_obsidian",
+      "title": "Obsidian",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "chrome",
+        "black",
+        "metal",
+        "liquid"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "sport_tennis",
+      "title": "On the Line",
+      "categories": [
+        "sport"
+      ],
+      "keywords": [
+        "tennis",
+        "clay",
+        "ball",
+        "terracotta"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dots_brand_x",
+      "title": "Dot X",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "x",
+        "logo",
+        "brand",
+        "dotx"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "tech_watch_train",
+      "title": "Gear Train",
+      "categories": [
+        "tech"
+      ],
+      "keywords": [
+        "watch",
+        "gears",
+        "clockwork",
+        "mechanical",
+        "ruby"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "aurora_violet",
+      "title": "Violet Veil",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "purple",
+        "pink",
+        "night"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_nordic",
+      "title": "Nordic",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "cool",
+        "blue",
+        "calm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "festive_rangoli",
+      "title": "Rangoli",
+      "categories": [
+        "festive"
+      ],
+      "keywords": [
+        "rangoli",
+        "mandala",
+        "diwali",
+        "pongal",
+        "colour"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "lines_topo_bone",
+      "title": "Survey",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "topographic",
+        "map",
+        "light"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_red_monolith",
+      "title": "Monolith",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "minimal",
+        "red",
+        "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_deep_space",
+      "title": "Deep Blue",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "blue",
+        "navy",
+        "dark"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "horizons_low_moon",
+      "title": "Low Moon",
+      "categories": [
+        "horizons"
+      ],
+      "keywords": [
+        "moon",
+        "sea",
+        "sailboat",
+        "night",
+        "reflection"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dotart_astronaut",
+      "title": "Astronaut",
+      "categories": [
+        "dot_art"
+      ],
+      "keywords": [
+        "astronaut",
+        "helmet",
+        "space"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "city_rooftop_cat",
+      "title": "Rooftop Cat",
+      "categories": [
+        "city"
+      ],
+      "keywords": [
+        "cat",
+        "rooftop",
+        "sunset",
+        "string lights",
+        "skyline"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
       "id": "mot_quiet_work_white",
       "title": "Quiet Work",
       "categories": [
@@ -186,6 +1030,312 @@
         "white"
       ],
       "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_horizon",
+      "title": "Horizon",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "horizon",
+        "line",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "zen_ink_mountains",
+      "title": "Ink Mountains",
+      "categories": [
+        "zen"
+      ],
+      "keywords": [
+        "sumi",
+        "ink",
+        "mountains",
+        "fisherman",
+        "minimal"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "botanical_wildflowers",
+      "title": "Wildflowers",
+      "categories": [
+        "botanical"
+      ],
+      "keywords": [
+        "flowers",
+        "poppy",
+        "daisy",
+        "meadow",
+        "spring"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "cozy_rainy_window",
+      "title": "Rainy Window",
+      "categories": [
+        "cozy"
+      ],
+      "keywords": [
+        "rain",
+        "window",
+        "bokeh",
+        "drops",
+        "night"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "paper_canyon",
+      "title": "Slot Canyon",
+      "categories": [
+        "paper"
+      ],
+      "keywords": [
+        "canyon",
+        "desert",
+        "terracotta",
+        "warm"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "orb_trio",
+      "title": "Trio",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "spheres",
+        "pastel",
+        "playful"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "retro_vinyl",
+      "title": "Side One",
+      "categories": [
+        "retro"
+      ],
+      "keywords": [
+        "vinyl",
+        "record",
+        "music",
+        "turntable"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "space_gas_giant",
+      "title": "Gas Giant",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "jupiter",
+        "planet",
+        "bands"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "pixel_starship",
+      "title": "Window Seat",
+      "categories": [
+        "pixel"
+      ],
+      "keywords": [
+        "spaceship",
+        "planet",
+        "space",
+        "stars"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "fluid_liquid_gold",
+      "title": "Liquid Gold",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "gold",
+        "luxury",
+        "warm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "sport_football",
+      "title": "Kick Off",
+      "categories": [
+        "sport"
+      ],
+      "keywords": [
+        "football",
+        "soccer",
+        "grass",
+        "pitch",
+        "green"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dots_fade_white",
+      "title": "Dot Fade",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "fade",
+        "white",
+        "minimal"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "tech_circuit",
+      "title": "Main Board",
+      "categories": [
+        "tech"
+      ],
+      "keywords": [
+        "circuit",
+        "pcb",
+        "electronics",
+        "traces",
+        "green"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "aurora_crimson",
+      "title": "Crimson Sky",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "red",
+        "aurora",
+        "dark"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_peach_fizz",
+      "title": "Peach Fizz",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "peach",
+        "pastel",
+        "light"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "festive_snowy_night",
+      "title": "Snowy Night",
+      "categories": [
+        "festive"
+      ],
+      "keywords": [
+        "christmas",
+        "snow",
+        "tree",
+        "winter",
+        "lights"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "lines_topo_red",
+      "title": "Terrain",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "topographic",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_quarter",
+      "title": "Quarters",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "shapes",
+        "bauhaus",
+        "pattern"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_peachy_keen",
+      "title": "Peachy",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "peach",
+        "light",
+        "warm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "horizons_fog_valley",
+      "title": "Fog Valley",
+      "categories": [
+        "horizons"
+      ],
+      "keywords": [
+        "forest",
+        "pine",
+        "fog",
+        "green",
+        "light"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dotart_rose",
+      "title": "Rose",
+      "categories": [
+        "dot_art"
+      ],
+      "keywords": [
+        "rose",
+        "flower",
+        "red",
+        "romantic"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "city_last_train",
+      "title": "Last Train",
+      "categories": [
+        "city"
+      ],
+      "keywords": [
+        "train",
+        "metro",
+        "night",
+        "black",
+        "amoled"
+      ],
+      "addedAt": "2026-12-24"
     },
     {
       "id": "mot_less_scroll_black",
@@ -203,6 +1353,314 @@
       "addedAt": "2026-10-08"
     },
     {
+      "id": "amoled_horizon_gold",
+      "title": "Gold Horizon",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "horizon",
+        "gold",
+        "warm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "zen_sand_garden",
+      "title": "Sand Garden",
+      "categories": [
+        "zen"
+      ],
+      "keywords": [
+        "sand",
+        "stones",
+        "karesansui",
+        "calm",
+        "beige"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "botanical_dandelion",
+      "title": "Dandelion",
+      "categories": [
+        "botanical"
+      ],
+      "keywords": [
+        "dandelion",
+        "seeds",
+        "wish",
+        "wind",
+        "blue"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "cozy_late_lamp",
+      "title": "Late Lamp",
+      "categories": [
+        "cozy"
+      ],
+      "keywords": [
+        "lamp",
+        "desk",
+        "study",
+        "book",
+        "green"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "paper_balloon",
+      "title": "Red Balloon",
+      "categories": [
+        "paper"
+      ],
+      "keywords": [
+        "balloon",
+        "clouds",
+        "sky",
+        "blue"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "orb_black_pearl",
+      "title": "Black Pearl",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "black",
+        "glossy",
+        "minimal"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "retro_radio",
+      "title": "Late Radio",
+      "categories": [
+        "retro"
+      ],
+      "keywords": [
+        "radio",
+        "dial",
+        "fm",
+        "amber"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "space_violet_moon",
+      "title": "Violet Moon",
+      "categories": [
+        "space"
+      ],
+      "keywords": [
+        "moon",
+        "purple",
+        "night"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "pixel_room",
+      "title": "Snowed In",
+      "categories": [
+        "pixel"
+      ],
+      "keywords": [
+        "cozy",
+        "room",
+        "cat",
+        "winter",
+        "night"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "fluid_abyss",
+      "title": "Abyss",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "ocean",
+        "blue",
+        "deep"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "sport_track",
+      "title": "Lane Four",
+      "categories": [
+        "sport"
+      ],
+      "keywords": [
+        "running",
+        "track",
+        "athletics",
+        "race"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dots_wave",
+      "title": "Dot Wave",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "wave",
+        "red",
+        "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "tech_exploded",
+      "title": "Exploded View",
+      "categories": [
+        "tech"
+      ],
+      "keywords": [
+        "phone",
+        "teardown",
+        "parts",
+        "isometric"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "aurora_arctic",
+      "title": "Arctic Night",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "blue",
+        "cyan",
+        "cold"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_midnight_city",
+      "title": "Midnight City",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "night",
+        "neon",
+        "dark"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "festive_fireworks",
+      "title": "Fireworks",
+      "categories": [
+        "festive"
+      ],
+      "keywords": [
+        "fireworks",
+        "new year",
+        "celebration",
+        "lake",
+        "night"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "lines_orbit",
+      "title": "Orbit",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "circles",
+        "orbit",
+        "rings"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_rings",
+      "title": "Rings",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "rings",
+        "circles",
+        "minimal"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_mono",
+      "title": "Mono",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "grey",
+        "monochrome",
+        "neutral"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "horizons_lighthouse",
+      "title": "Lighthouse",
+      "categories": [
+        "horizons"
+      ],
+      "keywords": [
+        "lighthouse",
+        "coast",
+        "sea",
+        "dusk",
+        "beam"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dotart_mountain",
+      "title": "Summit",
+      "categories": [
+        "dot_art"
+      ],
+      "keywords": [
+        "mountain",
+        "peak",
+        "hiking",
+        "sun"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "city_night_owls",
+      "title": "Night Owls",
+      "categories": [
+        "city"
+      ],
+      "keywords": [
+        "windows",
+        "apartment",
+        "neighbours",
+        "night",
+        "stories"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
       "id": "mot_one_more_red",
       "title": "One More",
       "categories": [
@@ -217,6 +1675,300 @@
       "addedAt": "2026-10-08"
     },
     {
+      "id": "amoled_ember_orb",
+      "title": "Ember",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "orb",
+        "glow",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "zen_koi_pond",
+      "title": "Koi Pond",
+      "categories": [
+        "zen"
+      ],
+      "keywords": [
+        "koi",
+        "fish",
+        "pond",
+        "lily",
+        "water"
+      ],
+      "topPick": true,
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "botanical_almond_blossom",
+      "title": "Almond Blossom",
+      "categories": [
+        "botanical"
+      ],
+      "keywords": [
+        "blossom",
+        "branch",
+        "flowers",
+        "spring",
+        "teal"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "cozy_campfire",
+      "title": "Campfire",
+      "categories": [
+        "cozy"
+      ],
+      "keywords": [
+        "campfire",
+        "tent",
+        "camping",
+        "stars",
+        "dog"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "paper_relief",
+      "title": "White Relief",
+      "categories": [
+        "paper"
+      ],
+      "keywords": [
+        "white",
+        "minimal",
+        "topographic",
+        "red"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "orb_stack",
+      "title": "Stack",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "stack",
+        "balance",
+        "sculpture"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "retro_test_card",
+      "title": "Stand By",
+      "categories": [
+        "retro"
+      ],
+      "keywords": [
+        "tv",
+        "test card",
+        "crt",
+        "scanlines"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "pixel_mountain",
+      "title": "Camp Fire",
+      "categories": [
+        "pixel"
+      ],
+      "keywords": [
+        "mountain",
+        "sunset",
+        "lake",
+        "camping"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "fluid_amethyst",
+      "title": "Amethyst",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "purple",
+        "violet",
+        "silk"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "sport_cricket",
+      "title": "Good Length",
+      "categories": [
+        "sport"
+      ],
+      "keywords": [
+        "cricket",
+        "stumps",
+        "pitch",
+        "ball"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dots_noise",
+      "title": "Static",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "noise",
+        "texture",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "tech_city_map",
+      "title": "Shortest Way",
+      "categories": [
+        "tech"
+      ],
+      "keywords": [
+        "map",
+        "city",
+        "streets",
+        "river",
+        "route"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "aurora_dawn",
+      "title": "Polar Dawn",
+      "categories": [
+        "aurora"
+      ],
+      "keywords": [
+        "green",
+        "gold",
+        "dawn"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_matcha",
+      "title": "Matcha",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "green",
+        "fresh",
+        "soft"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "festive_sky_lanterns",
+      "title": "Sky Lanterns",
+      "categories": [
+        "festive"
+      ],
+      "keywords": [
+        "lanterns",
+        "sky",
+        "wish",
+        "festival",
+        "night"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "lines_dune",
+      "title": "Dune",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "sand",
+        "dune",
+        "warm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_split",
+      "title": "Split",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "split",
+        "two tone",
+        "red",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_violet_hour",
+      "title": "Violet Hour",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "purple",
+        "pink",
+        "evening"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "horizons_one_window",
+      "title": "One Window",
+      "categories": [
+        "horizons"
+      ],
+      "keywords": [
+        "cabin",
+        "house",
+        "night",
+        "stars",
+        "dark"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dotart_wave",
+      "title": "Breaker",
+      "categories": [
+        "dot_art"
+      ],
+      "keywords": [
+        "wave",
+        "ocean",
+        "surf",
+        "sea"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "city_crossing",
+      "title": "Crossing",
+      "categories": [
+        "city"
+      ],
+      "keywords": [
+        "umbrella",
+        "zebra crossing",
+        "aerial",
+        "grey",
+        "red"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
       "id": "mot_small_steps_white",
       "title": "Small Steps",
       "categories": [
@@ -226,6 +1978,213 @@
         "progress",
         "habit",
         "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_violet_orb",
+      "title": "Violet Orb",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "orb",
+        "purple",
+        "glow"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "botanical_fern_print",
+      "title": "Fern Print",
+      "categories": [
+        "botanical"
+      ],
+      "keywords": [
+        "fern",
+        "cyanotype",
+        "blueprint",
+        "blue",
+        "vintage"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "cozy_little_ghost",
+      "title": "Little Ghost",
+      "categories": [
+        "cozy"
+      ],
+      "keywords": [
+        "ghost",
+        "balloon",
+        "cute",
+        "red",
+        "light"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "paper_keyhole",
+      "title": "Keyhole",
+      "categories": [
+        "paper"
+      ],
+      "keywords": [
+        "keyhole",
+        "depth",
+        "sunset",
+        "secret"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "orb_clay_sun",
+      "title": "Clay Sun",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "clay",
+        "terracotta",
+        "warm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "retro_departures",
+      "title": "Elsewhere",
+      "categories": [
+        "retro"
+      ],
+      "keywords": [
+        "split flap",
+        "airport",
+        "travel",
+        "flip clock"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "pixel_dungeon",
+      "title": "Locked Door",
+      "categories": [
+        "pixel"
+      ],
+      "keywords": [
+        "dungeon",
+        "torch",
+        "door",
+        "castle"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "fluid_pearl",
+      "title": "Pearl",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "white",
+        "light",
+        "pearl",
+        "soft"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "sport_chess",
+      "title": "Pawn to King",
+      "categories": [
+        "sport"
+      ],
+      "keywords": [
+        "chess",
+        "pawn",
+        "king",
+        "strategy",
+        "dark"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "dots_rings",
+      "title": "Ripple",
+      "categories": [
+        "dot_matrix"
+      ],
+      "keywords": [
+        "rings",
+        "ripple",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_red_alert",
+      "title": "Red Alert",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "red",
+        "bold",
+        "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "festive_red_lanterns",
+      "title": "Red Lanterns",
+      "categories": [
+        "festive"
+      ],
+      "keywords": [
+        "lanterns",
+        "lunar new year",
+        "red",
+        "gold",
+        "light"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "lines_midnight",
+      "title": "Isobar",
+      "categories": [
+        "lines"
+      ],
+      "keywords": [
+        "blue",
+        "map",
+        "night"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "geo_stairs",
+      "title": "Steps",
+      "categories": [
+        "geometric"
+      ],
+      "keywords": [
+        "steps",
+        "blocks",
+        "progress"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_sea_glass",
+      "title": "Sea Glass",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "teal",
+        "mint",
+        "light"
       ],
       "addedAt": "2026-10-08"
     },
@@ -244,6 +2203,159 @@
       "addedAt": "2026-10-08"
     },
     {
+      "id": "amoled_red_line",
+      "title": "Red Line",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "line",
+        "minimal",
+        "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "botanical_palm_light",
+      "title": "Palm Light",
+      "categories": [
+        "botanical"
+      ],
+      "keywords": [
+        "palm",
+        "shadow",
+        "sunlight",
+        "wall",
+        "beige"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "cozy_sleepy_moon",
+      "title": "Sleepy Moon",
+      "categories": [
+        "cozy"
+      ],
+      "keywords": [
+        "moon",
+        "clouds",
+        "sleep",
+        "cute",
+        "stars"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "paper_fronds",
+      "title": "Palm House",
+      "categories": [
+        "paper"
+      ],
+      "keywords": [
+        "palm",
+        "leaves",
+        "plant",
+        "jungle",
+        "green"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "orb_gold_drop",
+      "title": "Gold Drop",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "gold",
+        "luxury",
+        "sphere"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "retro_riso_orange",
+      "title": "Riso Orange",
+      "categories": [
+        "retro"
+      ],
+      "keywords": [
+        "risograph",
+        "print",
+        "orange",
+        "fruit"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "fluid_rose_satin",
+      "title": "Rose Satin",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "pink",
+        "rose",
+        "satin"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "sport_ice",
+      "title": "Face Off",
+      "categories": [
+        "sport"
+      ],
+      "keywords": [
+        "hockey",
+        "ice",
+        "rink",
+        "white"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "mesh_lilac_dream",
+      "title": "Lilac Dream",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "lilac",
+        "purple",
+        "pastel"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "festive_crescent_arch",
+      "title": "Crescent Arch",
+      "categories": [
+        "festive"
+      ],
+      "keywords": [
+        "ramadan",
+        "eid",
+        "crescent",
+        "moon",
+        "lantern"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "grad_citrus",
+      "title": "Citrus",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "yellow",
+        "orange",
+        "bright"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
       "id": "mot_build_it_red",
       "title": "Build It",
       "categories": [
@@ -254,6 +2366,72 @@
         "create",
         "founder",
         "red"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_dot_rise",
+      "title": "Dot Rise",
+      "categories": [
+        "amoled",
+        "dot_matrix"
+      ],
+      "keywords": [
+        "dots",
+        "grid",
+        "white"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "orb_ocean_pair",
+      "title": "Pair",
+      "categories": [
+        "3d"
+      ],
+      "keywords": [
+        "blue",
+        "two",
+        "calm"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_emerald",
+      "title": "Emerald",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "green",
+        "emerald",
+        "deep"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_desert",
+      "title": "Desert",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "sand",
+        "beige",
+        "earth"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "grad_blackout",
+      "title": "Blackout",
+      "categories": [
+        "gradient"
+      ],
+      "keywords": [
+        "black",
+        "grey",
+        "amoled"
       ],
       "addedAt": "2026-10-08"
     },
@@ -271,6 +2449,46 @@
       "addedAt": "2026-10-08"
     },
     {
+      "id": "amoled_arcs",
+      "title": "Arcs",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "arcs",
+        "circles",
+        "minimal"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_holo",
+      "title": "Holo",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "iridescent",
+        "holographic",
+        "pastel"
+      ],
+      "topPick": true,
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_tropic",
+      "title": "Tropic",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "teal",
+        "tropical",
+        "vivid"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
       "id": "mot_stay_hungry_black",
       "title": "Stay Hungry",
       "categories": [
@@ -280,6 +2498,45 @@
         "ambition",
         "drive",
         "black"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "amoled_stardust",
+      "title": "Stardust",
+      "categories": [
+        "amoled"
+      ],
+      "keywords": [
+        "stars",
+        "space",
+        "night"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "fluid_lava",
+      "title": "Lava",
+      "categories": [
+        "fluid"
+      ],
+      "keywords": [
+        "lava",
+        "fire",
+        "orange"
+      ],
+      "addedAt": "2026-10-08"
+    },
+    {
+      "id": "mesh_cherry_cola",
+      "title": "Cherry Cola",
+      "categories": [
+        "mesh"
+      ],
+      "keywords": [
+        "cherry",
+        "wine",
+        "dark"
       ],
       "addedAt": "2026-10-08"
     },
@@ -389,978 +2646,6 @@
         "dots",
         "led",
         "red"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_eclipse",
-      "title": "Eclipse",
-      "categories": [
-        "amoled"
-      ],
-      "keywords": [
-        "eclipse",
-        "ring",
-        "red",
-        "black"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_eclipse_ice",
-      "title": "Ice Eclipse",
-      "categories": [
-        "amoled"
-      ],
-      "keywords": [
-        "eclipse",
-        "blue",
-        "black"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_horizon",
-      "title": "Horizon",
-      "categories": [
-        "amoled"
-      ],
-      "keywords": [
-        "horizon",
-        "line",
-        "red"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_horizon_gold",
-      "title": "Gold Horizon",
-      "categories": [
-        "amoled"
-      ],
-      "keywords": [
-        "horizon",
-        "gold",
-        "warm"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_ember_orb",
-      "title": "Ember",
-      "categories": [
-        "amoled"
-      ],
-      "keywords": [
-        "orb",
-        "glow",
-        "red"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_violet_orb",
-      "title": "Violet Orb",
-      "categories": [
-        "amoled"
-      ],
-      "keywords": [
-        "orb",
-        "purple",
-        "glow"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_red_line",
-      "title": "Red Line",
-      "categories": [
-        "amoled"
-      ],
-      "keywords": [
-        "line",
-        "minimal",
-        "red"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_dot_rise",
-      "title": "Dot Rise",
-      "categories": [
-        "amoled",
-        "dot_matrix"
-      ],
-      "keywords": [
-        "dots",
-        "grid",
-        "white"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_arcs",
-      "title": "Arcs",
-      "categories": [
-        "amoled"
-      ],
-      "keywords": [
-        "arcs",
-        "circles",
-        "minimal"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "amoled_stardust",
-      "title": "Stardust",
-      "categories": [
-        "amoled"
-      ],
-      "keywords": [
-        "stars",
-        "space",
-        "night"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_crimson_silk",
-      "title": "Crimson Silk",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "silk",
-        "red",
-        "liquid",
-        "dark"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_obsidian",
-      "title": "Obsidian",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "chrome",
-        "black",
-        "metal",
-        "liquid"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_liquid_gold",
-      "title": "Liquid Gold",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "gold",
-        "luxury",
-        "warm"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_abyss",
-      "title": "Abyss",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "ocean",
-        "blue",
-        "deep"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_amethyst",
-      "title": "Amethyst",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "purple",
-        "violet",
-        "silk"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_pearl",
-      "title": "Pearl",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "white",
-        "light",
-        "pearl",
-        "soft"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_rose_satin",
-      "title": "Rose Satin",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "pink",
-        "rose",
-        "satin"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_emerald",
-      "title": "Emerald",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "green",
-        "emerald",
-        "deep"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_holo",
-      "title": "Holo",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "iridescent",
-        "holographic",
-        "pastel"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "fluid_lava",
-      "title": "Lava",
-      "categories": [
-        "fluid"
-      ],
-      "keywords": [
-        "lava",
-        "fire",
-        "orange"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_sunset_bloom",
-      "title": "Sunset Bloom",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "sunset",
-        "warm",
-        "orange",
-        "pink"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_nordic",
-      "title": "Nordic",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "cool",
-        "blue",
-        "calm"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_peach_fizz",
-      "title": "Peach Fizz",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "peach",
-        "pastel",
-        "light"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_midnight_city",
-      "title": "Midnight City",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "night",
-        "neon",
-        "dark"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_matcha",
-      "title": "Matcha",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "green",
-        "fresh",
-        "soft"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_red_alert",
-      "title": "Red Alert",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "red",
-        "bold",
-        "black"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_lilac_dream",
-      "title": "Lilac Dream",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "lilac",
-        "purple",
-        "pastel"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_desert",
-      "title": "Desert",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "sand",
-        "beige",
-        "earth"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_tropic",
-      "title": "Tropic",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "teal",
-        "tropical",
-        "vivid"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "mesh_cherry_cola",
-      "title": "Cherry Cola",
-      "categories": [
-        "mesh"
-      ],
-      "keywords": [
-        "cherry",
-        "wine",
-        "dark"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "grad_red_dusk",
-      "title": "Red Dusk",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "red",
-        "black",
-        "dark"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "grad_deep_space",
-      "title": "Deep Blue",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "blue",
-        "navy",
-        "dark"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "grad_peachy_keen",
-      "title": "Peachy",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "peach",
-        "light",
-        "warm"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "grad_mono",
-      "title": "Mono",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "grey",
-        "monochrome",
-        "neutral"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "grad_violet_hour",
-      "title": "Violet Hour",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "purple",
-        "pink",
-        "evening"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "grad_sea_glass",
-      "title": "Sea Glass",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "teal",
-        "mint",
-        "light"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "grad_citrus",
-      "title": "Citrus",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "yellow",
-        "orange",
-        "bright"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "grad_blackout",
-      "title": "Blackout",
-      "categories": [
-        "gradient"
-      ],
-      "keywords": [
-        "black",
-        "grey",
-        "amoled"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "aurora_borealis",
-      "title": "Borealis",
-      "categories": [
-        "aurora"
-      ],
-      "keywords": [
-        "northern lights",
-        "green",
-        "night"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "aurora_violet",
-      "title": "Violet Veil",
-      "categories": [
-        "aurora"
-      ],
-      "keywords": [
-        "purple",
-        "pink",
-        "night"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "aurora_crimson",
-      "title": "Crimson Sky",
-      "categories": [
-        "aurora"
-      ],
-      "keywords": [
-        "red",
-        "aurora",
-        "dark"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "aurora_arctic",
-      "title": "Arctic Night",
-      "categories": [
-        "aurora"
-      ],
-      "keywords": [
-        "blue",
-        "cyan",
-        "cold"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "aurora_dawn",
-      "title": "Polar Dawn",
-      "categories": [
-        "aurora"
-      ],
-      "keywords": [
-        "green",
-        "gold",
-        "dawn"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "orb_chrome_moon",
-      "title": "Chrome Moon",
-      "categories": [
-        "3d"
-      ],
-      "keywords": [
-        "chrome",
-        "sphere",
-        "metal",
-        "black"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "orb_red_on_red",
-      "title": "Red on Red",
-      "categories": [
-        "3d"
-      ],
-      "keywords": [
-        "red",
-        "sphere",
-        "monochrome"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "orb_trio",
-      "title": "Trio",
-      "categories": [
-        "3d"
-      ],
-      "keywords": [
-        "spheres",
-        "pastel",
-        "playful"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "orb_black_pearl",
-      "title": "Black Pearl",
-      "categories": [
-        "3d"
-      ],
-      "keywords": [
-        "black",
-        "glossy",
-        "minimal"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "orb_stack",
-      "title": "Stack",
-      "categories": [
-        "3d"
-      ],
-      "keywords": [
-        "stack",
-        "balance",
-        "sculpture"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "orb_clay_sun",
-      "title": "Clay Sun",
-      "categories": [
-        "3d"
-      ],
-      "keywords": [
-        "clay",
-        "terracotta",
-        "warm"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "orb_gold_drop",
-      "title": "Gold Drop",
-      "categories": [
-        "3d"
-      ],
-      "keywords": [
-        "gold",
-        "luxury",
-        "sphere"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "orb_ocean_pair",
-      "title": "Pair",
-      "categories": [
-        "3d"
-      ],
-      "keywords": [
-        "blue",
-        "two",
-        "calm"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "dots_red_sun",
-      "title": "Red Sun",
-      "categories": [
-        "dot_matrix"
-      ],
-      "keywords": [
-        "sun",
-        "red",
-        "halftone"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "dots_brand_x",
-      "title": "Dot X",
-      "categories": [
-        "dot_matrix"
-      ],
-      "keywords": [
-        "x",
-        "logo",
-        "brand",
-        "dotx"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "dots_fade_white",
-      "title": "Dot Fade",
-      "categories": [
-        "dot_matrix"
-      ],
-      "keywords": [
-        "fade",
-        "white",
-        "minimal"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "dots_wave",
-      "title": "Dot Wave",
-      "categories": [
-        "dot_matrix"
-      ],
-      "keywords": [
-        "wave",
-        "red",
-        "black"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "dots_noise",
-      "title": "Static",
-      "categories": [
-        "dot_matrix"
-      ],
-      "keywords": [
-        "noise",
-        "texture",
-        "white"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "dots_rings",
-      "title": "Ripple",
-      "categories": [
-        "dot_matrix"
-      ],
-      "keywords": [
-        "rings",
-        "ripple",
-        "red"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "lines_topo_black",
-      "title": "Contour",
-      "categories": [
-        "lines"
-      ],
-      "keywords": [
-        "topographic",
-        "map",
-        "black"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "lines_topo_bone",
-      "title": "Survey",
-      "categories": [
-        "lines"
-      ],
-      "keywords": [
-        "topographic",
-        "map",
-        "light"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "lines_topo_red",
-      "title": "Terrain",
-      "categories": [
-        "lines"
-      ],
-      "keywords": [
-        "topographic",
-        "red"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "lines_orbit",
-      "title": "Orbit",
-      "categories": [
-        "lines"
-      ],
-      "keywords": [
-        "circles",
-        "orbit",
-        "rings"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "lines_dune",
-      "title": "Dune",
-      "categories": [
-        "lines"
-      ],
-      "keywords": [
-        "sand",
-        "dune",
-        "warm"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "lines_midnight",
-      "title": "Isobar",
-      "categories": [
-        "lines"
-      ],
-      "keywords": [
-        "blue",
-        "map",
-        "night"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "geo_bauhaus_sun",
-      "title": "Bauhaus Sun",
-      "categories": [
-        "geometric"
-      ],
-      "keywords": [
-        "bauhaus",
-        "circle",
-        "red"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "geo_red_monolith",
-      "title": "Monolith",
-      "categories": [
-        "geometric"
-      ],
-      "keywords": [
-        "minimal",
-        "red",
-        "black"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "geo_quarter",
-      "title": "Quarters",
-      "categories": [
-        "geometric"
-      ],
-      "keywords": [
-        "shapes",
-        "bauhaus",
-        "pattern"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "geo_rings",
-      "title": "Rings",
-      "categories": [
-        "geometric"
-      ],
-      "keywords": [
-        "rings",
-        "circles",
-        "minimal"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "geo_split",
-      "title": "Split",
-      "categories": [
-        "geometric"
-      ],
-      "keywords": [
-        "split",
-        "two tone",
-        "red",
-        "white"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "geo_stairs",
-      "title": "Steps",
-      "categories": [
-        "geometric"
-      ],
-      "keywords": [
-        "steps",
-        "blocks",
-        "progress"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "space_red_giant",
-      "title": "Red Giant",
-      "categories": [
-        "space"
-      ],
-      "keywords": [
-        "planet",
-        "red",
-        "space"
-      ],
-      "topPick": true,
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "space_ice_world",
-      "title": "Ice World",
-      "categories": [
-        "space"
-      ],
-      "keywords": [
-        "planet",
-        "blue",
-        "cold"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "space_gas_giant",
-      "title": "Gas Giant",
-      "categories": [
-        "space"
-      ],
-      "keywords": [
-        "jupiter",
-        "planet",
-        "bands"
-      ],
-      "addedAt": "2026-10-08"
-    },
-    {
-      "id": "space_violet_moon",
-      "title": "Violet Moon",
-      "categories": [
-        "space"
-      ],
-      "keywords": [
-        "moon",
-        "purple",
-        "night"
       ],
       "addedAt": "2026-10-08"
     }
